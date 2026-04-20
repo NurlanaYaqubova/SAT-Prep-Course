@@ -1,0 +1,212 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+  background-color: #fafafa;
+}
+
+.select2-container {
+  display: flex;
+  height: 100vh;
+
+  /* Sidebar */
+  .select2-sidebar {
+    width: 220px;
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+.select2-nav {
+    margin-top: 10px;
+
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      margin-bottom: 230%;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .select2-nav-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      margin: 0 6px;
+      border-radius: 10px;
+      color: #1f2a37;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+
+      i {
+        width: 18px;
+        text-align: center;
+      }
+
+      span {
+        font-size: 14px;
+        font-weight: 500;
+      }
+
+      &:hover {
+        background: #f3e8ff; // light purple on hover
+        color: #111827;
+      }
+    }
+
+    .select2-nav-item.active {
+      background: #f1e7ff; // active background similar to screenshot
+      color: #5c2d91; // primary purple text
+
+      i {
+        color: #5c2d91;
+      }
+    }
+  }
+    .select2-logo {
+      font-weight: bold;
+      font-size: 20px;
+      padding: 20px 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logout {
+     color: #ff007a;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            margin-left: 10px;
+            margin-top: auto;
+    }
+  }
+
+  /* Main Content */
+  .select2-main-content {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+
+    h1 {
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+
+    .step {
+      font-size: 14px;
+      color: #777;
+      margin-bottom: 20px;
+    }
+
+    /* Tabs */
+    .select2-tabs {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid #ddd;
+
+      .tab {
+        background: none;
+        border: none;
+        font-size: 14px;
+        padding: 10px 0;
+        color: #333;
+        cursor: pointer;
+        border-bottom: 2px solid transparent;
+
+        &.active {
+          color: #5f259f;
+          border-bottom: 2px solid #5f259f;
+        }
+      }
+    }
+
+    /* Material List */
+    .select2-material-list {
+      flex-grow: 1;
+      padding-right: 10px;
+
+      .select2-material-item {
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        margin-bottom: 15px;
+        padding: 15px;
+        width: 90%;
+
+        .select2-material-header {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          font-size: 14px;
+          font-weight: 500;
+
+          .img {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+          }
+
+          .select2-left {
+            width: 100%;
+            display: flex;
+
+            p {
+              color: gray;
+              font-weight: 700;
+            }
+
+            img {
+              background-color: #ddd;
+              margin-right: 5px;
+            }
+          }
+        }
+
+        .select2-material-body {
+          margin-top: 15px;
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+          gap: 10px;
+
+          input,
+          select {
+            padding: 10px;
+            margin-bottom: 10px;
+            font-size: 14px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            width: 90%;
+          }
+        }
+      }
+
+      /* Show More Button */
+      .show-more {
+        background: none;
+        border: 1px solid #5f259f;
+        color: #5f259f;
+        padding: 8px 16px;
+        font-size: 14px;
+        border-radius: 11px;
+        margin-top: 40px;
+        height: 40px;
+        cursor: pointer;
+        display: block;
+        margin: auto;
+      }
+    }
+  }
+}

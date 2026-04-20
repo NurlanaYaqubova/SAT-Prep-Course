@@ -1,0 +1,220 @@
+.dashboard-layout {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard-sidebar {
+  width: 220px;
+  background-color: white;
+  display: flex;
+  padding: 20px;
+  flex-direction: column;
+  justify-content: space-between;
+
+  .dashboard-logo {
+    font-size: 22px;
+    padding: 20px 10px;
+    color: black;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+  }
+
+  .dashboard-logout {
+    color: #ff007a;
+    font-size: 16px;
+    margin-left: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 20px;
+  }
+}
+
+.dashboard-main {
+  flex: 1;
+  padding: 40px;
+  background-color: #f9f8fc;
+
+  .dashboard-top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    h1 {
+      font-size: 24px;
+    }
+
+    .dashboard-create-new {
+      background-color: #5c2d91;
+      color: white;
+      border: none;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 20px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+  }
+
+  .dashboard-quiz-options {
+    margin: 20px 0;
+    font-size: 14px;
+    padding-bottom: 5px;
+    display: flex;
+    gap: 30px;
+    border-bottom: 1px solid #e0e0e4;
+    padding-bottom: 0px;
+
+    .dashboard-tab {
+      padding-bottom: 5px;
+
+      &--active {
+        border-bottom: 3px solid #5c2d91;
+      }
+    }
+  }
+
+  .dashboard-quiz-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+
+    .dashboard-quiz-card {
+      background-color: #fae6ff;
+      border-radius: 12px;
+      padding: 24px;
+      width: 28%;
+      min-width: 260px;
+      position: relative;
+      border: 2px solid transparent;
+      background-clip: padding-box;
+      box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
+
+      &::before {
+        content: '';
+        position: absolute;
+        top: -2px;
+        left: -2px;
+        right: -2px;
+        bottom: -2px;
+        background: linear-gradient(to right, #f72585, #7209b7);
+        z-index: -1;
+        border-radius: 12px;
+      }
+
+      .dashboard-card-header {
+        font-size: 13px;
+        font-weight: bold;
+        color: #5c2d91;
+        margin-bottom: 10px;
+        position: relative;
+
+        .dashboard-menu-dots {
+          position: absolute;
+          top: 0;
+          right: 0;
+          cursor: pointer;
+
+          i {
+            color: #000;
+            background-color: white;
+            width: 20px;
+            height: 20px;
+            border-radius: 3px;
+            text-align: center;
+            padding-top: 3px;
+          }
+        }
+      }
+
+      h2 {
+        font-size: 18px;
+        margin-bottom: 12px;
+        color: #222;
+      }
+
+      p {
+        font-size: 13px;
+        color: #444;
+        margin-bottom: 20px;
+        line-height: 1.5;
+      }
+
+      .dashboard-card-footer {
+        display: flex;
+        justify-content: space-between;
+
+        .dashboard-info-block {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          font-size: 13px;
+          color: #333;
+
+          img {
+            width: 24px;
+            height: 24px;
+          }
+
+          .dashboard-info-text {
+            display: flex;
+            flex-direction: column;
+
+            .dashboard-info-main {
+              font-weight: bold;
+              font-size: 14px;
+            }
+
+            .dashboard-info-label {
+              font-size: 12px;
+              color: #666;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .dashboard-bottom-bar {
+    margin-top: 23%;
+    margin-left: 36%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .dashboard-pagination {
+      span {
+        margin: 0 5px;
+        font-size: 16px;
+        cursor: pointer;
+      }
+
+      .dashboard-pagination__active {
+        background-color: #5c2d91;
+        color: white;
+        padding: 4px 8px;
+        border-radius: 4px;
+      }
+
+      .dashboard-pagination__disabled {
+        color: #aaa;
+        cursor: default;
+      }
+    }
+
+    .dashboard-create-btn {
+      background-color: #5E328B;
+      color: white;
+      border: none;
+      margin-top: 40px;
+      padding: 10px 18px;
+      border-radius: 20px;
+      font-weight: 600;
+      font-size: 13px;
+      cursor: pointer;
+    }
+  }
+}

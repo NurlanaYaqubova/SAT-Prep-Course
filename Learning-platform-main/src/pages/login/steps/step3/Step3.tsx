@@ -41,13 +41,6 @@ const schema = yup.object().shape({
 const Step3: FC<Step3Props> = ({ formData, setFormData, onNext, step }) => {
   const [showPassword, setShowPassword] = useState(false);
   const [showRepeatPassword, setShowRepeatPassword] = useState(false);
-  const steps = [
-    { title: "General Details" },
-    { title: "Verification" },
-    { title: "Password" },
-    { title: "Card details" },
-    { title: "Confirmation" },
-  ];
   const {
     register,
     handleSubmit,
@@ -85,7 +78,7 @@ const Step3: FC<Step3Props> = ({ formData, setFormData, onNext, step }) => {
         Password must contain between 8 and 72 characters.
       </p>
 
-      <ProgressStepper currentStep={step - 1} steps={steps}/>
+      <ProgressStepper currentStep={step - 1} />
       <form className="step3_form" onSubmit={handleSubmit(onSubmit)}>
         <div className="step3_form_content">
           <label htmlFor="password">

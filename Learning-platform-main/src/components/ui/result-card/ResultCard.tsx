@@ -1,5 +1,5 @@
 import styles from "./result-card.module.scss";
-import { FC } from "react";
+import type { FC } from "react";
 
 interface ResultCardProps {
   sn: string;

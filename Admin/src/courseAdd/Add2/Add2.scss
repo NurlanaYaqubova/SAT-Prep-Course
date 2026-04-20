@@ -1,0 +1,218 @@
+.add2-page {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f8f8f8;
+  color: #333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  .add2-sidebar {
+    width: 220px;
+    background-color: white;
+    border-right: 1px solid white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    .add2-logo {
+      font-weight: bold;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      padding-top: 20px;
+      gap: 10px;
+
+      img {
+        height: auto;
+      }
+    }
+
+    .add2-nav {
+      margin-top: 30px;
+
+      ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .add2-nav-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 12px;
+        margin: 0 6px;
+        border-radius: 10px;
+        color: #1f2a37;
+        cursor: pointer;
+        transition: background-color 0.2s ease, color 0.2s ease;
+
+        i {
+          width: 18px;
+          text-align: center;
+        }
+
+        span {
+          font-size: 14px;
+          font-weight: 500;
+        }
+
+        &:hover {
+          background: #f3e8ff;
+          color: #111827;
+        }
+      }
+
+      .add2-nav-item--active {
+        background: #f1e7ff;
+        color: #5c2d91;
+
+        i {
+          color: #5c2d91;
+        }
+      }
+    }
+
+    .add2-logout {
+      color: #ff007a;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 600;
+      margin-left: 10px;
+      margin-top: auto;
+    }
+  }
+
+  .add2-main {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    h1 {
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+
+    .add2-steps {
+      display: flex;
+      gap: 40px;
+      width: 100%;
+      margin-bottom: 30px;
+
+      .add2-step {
+        width: 49%;
+
+        h3 {
+          font-size: 14px;
+          margin-bottom: 10px;
+        }
+
+        select {
+          padding: 10px;
+          border: 1px solid #ddd;
+          border-radius: 6px;
+          margin-top: 10px;
+          font-size: 14px;
+          width: 100%;
+        }
+      }
+    }
+
+    .add2-materials {
+      h3 {
+        font-size: 14px;
+        margin-bottom: 15px;
+      }
+
+      .add2-material-list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+
+        .add2-edit-btn {
+          border: none;
+        }
+
+        li {
+          display: flex;
+          align-items: center;
+          background: #f7f7f9;
+          padding: 12px;
+          border-radius: 6px;
+
+          .add2-icon {
+            background: #e4e4e9;
+            padding: 10px;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 14px;
+            margin-right: 12px;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            img {
+              width: 100%;
+              height: auto;
+            }
+          }
+
+          .add2-text {
+            flex: 1;
+
+            .add2-title {
+              font-size: 14px;
+              font-weight: 500;
+            }
+
+            .add2-type {
+              font-size: 12px;
+              color: gray;
+            }
+          }
+
+          img {
+            width: 20px;
+            height: auto;
+            cursor: pointer;
+          }
+        }
+      }
+    }
+
+    .add2-action-buttons {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-top: auto;
+
+      .add2-cancel-btn,
+      .add2-next-btn {
+        padding: 10px 20px;
+        font-size: 14px;
+        border-radius: 99px;
+        font-weight: 600;
+        border: none;
+        cursor: pointer;
+      }
+
+      .add2-cancel-btn {
+        background-color: #f1f1f1;
+        color: #333;
+      }
+
+      .add2-next-btn {
+        background-color: #5f259f;
+        color: white;
+      }
+    }
+  }
+}

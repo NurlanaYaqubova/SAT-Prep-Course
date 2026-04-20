@@ -1,0 +1,233 @@
+.student3-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background-color: #f9f9fb;
+  font-family: Arial, sans-serif;
+}
+
+/* SIDEBAR */
+.student3-sidebar {
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #fff;
+}
+
+.student3-sidebar-logo {
+  padding: 1.5vw;
+
+  .student3-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.6vw;
+    font-size: 25px;
+    font-weight: bold;
+
+  
+  }
+}
+.student3-info{
+  margin-top: 15px;
+}
+.student3-sidebar-content {
+  background: #faf7fc;
+  margin: auto;
+  width: 90%;
+  height: 750px;
+  padding: 1vw 1.5vw;
+  border-radius: 10px;
+}
+
+.student3-section-title {
+  font-size: 1vw;
+  font-weight: bold;
+}
+
+.student3-student-name {
+  color: #5e328b;
+  font-size: 0.95vw;
+  margin-bottom: 1vw;
+}
+
+.student3-sidebar-nav a {
+  display: block;
+  padding: 0.8vw 1vw;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #111827;
+
+  &.active {
+    background: #f0e8f5;
+    font-weight: 600;
+  }
+}
+
+.student3-sidebar-logout {
+  padding: 1.2vw;
+}
+
+.student3-logout {
+  color: #ff007a;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* MAIN */
+.student3-main {
+  flex: 1;
+  padding: 25px;
+}
+
+/* STUDENT BOX */
+.student3-student-box {
+  display: flex;
+  justify-content: space-between;
+  background: #f3eaff;
+  border: 1px solid #e0e0e4;
+  border-radius: 12px;
+  padding: 10px 30px;
+  margin-bottom: 15px;
+}
+
+.student3-student-left {
+  display: flex;
+  gap: 20px;
+}
+
+.student3-avatar img {
+  margin-top: 15px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.student3-info {
+  strong {
+    font-size: 1.1rem;
+    margin-right: 10px;
+  }
+}
+
+.student3-license {
+  background: #198754;
+  color: white;
+  font-size: 12px;
+  padding: 3px 9px;
+  border-radius: 6px;
+}
+
+.student3-stats {
+  display: flex;
+  margin-top: 15px;
+  gap: 15px;
+  font-size: 14px;
+}
+
+/* RIGHT CIRCLES */
+.student3-student-right {
+  display: flex;
+  gap: 40px;
+}
+
+.student3-circle-box {
+  text-align: center;
+
+  span {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    background: #ede7f6;
+  }
+
+  &.green span {
+    border: 5px solid #198754;
+  }
+
+  &.red span {
+    border: 5px solid #DC3545;
+  }
+
+  &.purple span {
+    border: 5px solid #DC3545;
+  }
+}
+
+/* COURSES */
+.student3-courses-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.student3-course-card {
+  padding: 7px 15px;
+  border: 1px solid #e0e0e4;
+  height: 122px;
+  border-radius: 10px;
+  background: #fff;
+
+  h4 {
+    font-size: 14px;
+  }
+}
+
+.student3-batch {
+  font-size: 12px;
+  border: 1px solid #D3D3D3;
+  border-radius: 4px;
+  margin-top: 2px;
+  padding-left: 4px;
+  width: 100px;
+}
+
+.student3-date {
+  font-size: 12px;
+   margin-top: 4px;
+  color: #999;
+}
+
+.student3-status {
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 6px;
+
+  &.absent {
+    background: #ffe5e5;
+    color: #f12222;
+    margin-top: 2px;
+    width: 112px;
+  }
+
+  &.present {
+    width: 112px;
+    margin-top: 2px;
+    background: #e3f9ec;
+    color: #00aa55;
+  }
+}
+
+/* PAGINATION */
+.student3-pagination {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+
+  a {
+    padding: 6px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #444;
+
+    &.active {
+      background: #5c2d91;
+      color: #fff;
+    }
+  }
+}

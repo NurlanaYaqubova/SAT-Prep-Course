@@ -1,5 +1,5 @@
 export interface Course {
-  id: string;
+  id: number | string;
   title: string;
   duration: string;
   rating: number;

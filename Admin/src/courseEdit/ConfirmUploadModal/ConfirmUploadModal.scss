@@ -1,0 +1,116 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Modal Styles */
+.modal-upload {
+  background-color: white;
+  border-radius: 12px;
+  padding: 40px 32px;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+
+  h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 16px;
+  }
+
+  .description {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 32px;
+    line-height: 1.5;
+  }
+
+  /* Summary Section */
+  .summary {
+    text-align: left;
+    margin-bottom: 32px;
+
+    h2 {
+      border-bottom: 1px solid #eee;
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+
+      .column {
+        flex: 1;
+
+        .field {
+          margin-bottom: 16px;
+
+          label {
+            font-size: 13px;
+            color: #888;
+            display: block;
+            margin-bottom: 4px;
+          }
+
+          .value {
+            font-size: 14px;
+            color: #222;
+            font-weight: 500;
+            padding-bottom: 4px;
+          }
+        }
+      }
+    }
+  }
+
+  /* Buttons */
+  .buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+
+    button {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      width: 100%;
+      transition: background-color 0.2s ease;
+
+      &.cancel-btn {
+        background-color: #e0e0e4;
+        color: #222;
+
+        &:hover {
+          background-color: #e4e1ec;
+        }
+      }
+
+      &.confirm-btn {
+        background-color: #5f259f;
+        color: white;
+
+        &:hover {
+          background-color: #4a1e85;
+        }
+      }
+    }
+  }
+}

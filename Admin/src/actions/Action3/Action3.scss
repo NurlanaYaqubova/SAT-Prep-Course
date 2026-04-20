@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.success-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    width: 100%;
+    padding: 40px 60px;
+    min-height: 100vh;
+
+    .upload-text {
+        font-size: 16px;
+        color: #555;
+
+        .bold {
+            font-weight: 600;
+            color: #000;
+        }
+
+        .subject {
+            font-weight: 600;
+            color: #000;
+        }
+    }
+
+    .owl-image {
+        width: 120px;
+        height: auto;
+    }
+
+    .dashboard-btn {
+        padding: 10px 24px;
+        background-color: #5f259f;
+        color: #fff;
+        border: none;
+        border-radius: 6px;
+        font-size: 14px;
+        cursor: pointer;
+        transition: background-color 0.2s ease-in-out;
+
+        &:hover {
+            background-color: #4b1c7f;
+        }
+    }
+
+    .countdown-text {
+        font-size: 13px;
+        color: #888;
+
+        .countdown {
+            color: red;
+            font-weight: 600;
+            margin-left: 4px;
+            margin-right: 4px;
+        }
+    }
+}

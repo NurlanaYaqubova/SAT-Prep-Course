@@ -1,0 +1,59 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body,
+html,
+#root {
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+.success-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  color: #1f2a37;
+
+  .success-owl-image {
+    width: 140px;
+    height: auto;
+    margin-bottom: 32px;
+  }
+
+  .success-title {
+    font-size: 28px;
+    margin-bottom: 16px;
+    color: #111;
+  }
+
+  .success-message {
+    font-size: 15px;
+    color: #4b5563;
+    line-height: 1.6;
+    margin-bottom: 32px;
+  }
+
+  .success-dashboard-btn {
+    background-color: #F72585;
+    color: white;
+    border: none;
+    padding: 12px 32px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+
+    &:hover {
+      background-color: #4b1c7f;
+    }
+  }
+}

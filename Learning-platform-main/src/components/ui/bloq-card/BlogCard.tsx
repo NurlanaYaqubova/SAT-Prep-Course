@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "./bloq-card.module.scss";
-import { FC } from "react";
+import type { FC } from "react";
 
 interface BloqCardProps {
   bi: string;

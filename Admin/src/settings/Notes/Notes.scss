@@ -1,0 +1,311 @@
+// 🎨 Renk Değişkenleri
+$background: #fafbfc;
+$text-color: #22223b;
+$accent: #5f3dc4;
+$light-accent: #f0e8f5;
+$hover-bg: #e4d5ff;
+$note-bg: #fff;
+$gray: #6c6c80;
+$border-color: #ececec;
+
+// 🧱 Genel Stil
+body {
+  margin: 0;
+  font-family: 'Inter', Arial, sans-serif;
+  background: $background;
+  color: $text-color;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.notes-container {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+// 🧭 Sidebar
+.notes-sidebar {
+  width: 220px;
+  height: 100vh;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+
+  &-top,
+  &-bottom {
+    padding: 20px 20px 10px 20px;
+    background-color: #fff;
+  }
+
+  .notes-logo {
+    font-size: 22px;
+    font-weight: 600;
+    padding-top: 10px;
+    color: #111;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    &-icon {
+      font-size: 22px;
+    }
+  }
+
+  .notes-sidebar-menu {
+    flex-grow: 1;
+    width: 85%;
+    height: 660px;
+    margin: auto;
+    border-radius: 10px;
+    background-color: #faf7fc;
+    padding: 20px 10px;
+
+    .notes-menu {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding: 0;
+      margin: 0;
+
+      li {
+        font-size: 15px;
+        color: #222;
+        padding: 10px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background 0.2s;
+
+        &:hover {
+          background-color: $hover-bg;
+        }
+
+        &.notes-active {
+          background-color: $light-accent;
+          font-weight: 500;
+          color: black;
+        }
+      }
+    }
+  }
+
+  .notes-logout {
+    font-size: 16px;
+    color: #ff007a;
+    text-decoration: none;
+    display: flex;
+    margin: 0 0 20px 10px;
+    align-items: center;
+    gap: 6px;
+
+    &-icon {
+      font-size: 16px;
+      font-weight: 600;
+    }
+  }
+}
+
+// 📘 Main
+.notes-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 40px 40px 24px;
+  background: $background;
+  min-width: 0;
+  height: 100vh;
+  overflow: hidden;
+
+  .notes-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin: 0;
+    }
+  }
+
+  // 🔖 Tabs
+  .notes-tabs {
+    display: flex;
+    gap: 24px;
+    border-bottom: 1.5px solid $border-color;
+    margin-bottom: 18px;
+
+    .notes-tab {
+      background: none;
+      border: none;
+      outline: none;
+      font-size: 1rem;
+      font-weight: 500;
+      color: #22223b;
+      padding: 12px 0;
+      cursor: pointer;
+      border-bottom: 2.5px solid transparent;
+      transition: border 0.2s, color 0.2s;
+
+      &.notes-active {
+        color: #3B82F6;
+        border-bottom: 2.5px solid #3B82F6;
+      }
+    }
+  }
+
+  // 🗒️ Notes List
+  .notes-notes-list {
+    flex: 0 0 auto;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 0;
+    padding-bottom: 0;
+
+    .notes-note-card {
+      background: $note-bg;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(60, 60, 100, 0.07);
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      padding: 10px 12px;
+      min-height: 56px;
+      position: relative;
+
+      .notes-note-left {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        .notes-note-time {
+          background: $text-color;
+          color: #fff;
+          font-size: 1rem;
+          font-weight: 600;
+          border-radius: 8px;
+          padding: 8px 16px;
+          min-width: 48px;
+          text-align: center;
+          display: inline-block;
+        }
+      }
+
+      .notes-note-content {
+        flex: 1 1 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+
+        .notes-note-title {
+          font-size: 1rem;
+          font-weight: 500;
+          color: $text-color;
+          margin-bottom: 2px;
+        }
+
+        .notes-note-preview {
+          font-size: 0.97rem;
+          color: $gray;
+          background: #f3f4fa;
+          border-radius: 6px;
+          padding: 6px 12px;
+      }
+    }
+      .notes-note-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-left: 8px;
+
+        button {
+          background: none;
+          border: none;
+          color: $gray;
+          font-size: 1.1rem;
+          cursor: pointer;
+          padding: 4px 6px;
+          border-radius: 6px;
+          transition: background 0.2s, color 0.2s;
+
+          &:hover {
+            background: #f3f4fa;
+            color: $accent;
+          }
+        }
+      }
+    }
+  }
+
+  // 📄 Pagination
+  .notes-pagination {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 18px;
+    justify-content: center;
+    flex-shrink: 0;
+    background: $background;
+    padding-top: 8px;
+
+    .notes-page,
+    .notes-prev,
+    .notes-next {
+      background: #fff;
+      border: 1px solid $border-color;
+      border-radius: 8px;
+      padding: 4px 12px;
+      font-size: 1rem;
+      color: $gray;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+
+      &.notes-active {
+        background: #5E328B;
+        color: #fff;
+        border-color: #5E328B;
+        font-weight: 600;
+      }
+    }
+
+    .notes-prev:disabled {
+      color: #bdbdbd;
+      background: #f3f4fa;
+      cursor: not-allowed;
+    }
+
+    span {
+      color: #bdbdbd;
+      font-size: 1rem;
+      padding: 0 4px;
+    }
+  }
+}
+
+// 📱 Responsive
+@media (max-width: 900px) {
+  .notes-main {
+    padding: 16px 4px;
+  }
+
+  .notes-sidebar {
+    width: 70px;
+    padding: 0;
+
+    &-top,
+    &-bottom,
+    .notes-menu {
+      padding-left: 8px;
+    }
+
+    .notes-logo {
+      font-size: 1.1rem;
+    }
+  }
+}

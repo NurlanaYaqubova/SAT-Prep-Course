@@ -1,0 +1,139 @@
+/* Panel Reset */
+.panel-container * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Layout */
+.panel-container {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+}
+
+/* Sidebar */
+.panel-sidebar {
+  width: 15%;
+  background-color: #fff;
+  padding: 2%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.panel-logo {
+  font-weight: bold;
+  font-size: 1.5em;
+}
+
+/* Navigation */
+.panel-nav-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 230%;
+}
+
+.panel-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #1f2a37;
+  transition: 0.2s;
+
+  span {
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  &:hover {
+    background: #f3e8ff;
+  }
+}
+
+.panel-nav-item--active {
+  background: #f1e7ff;
+  color: #5c2d91;
+}
+
+/* Logout */
+.panel-logout {
+  color: #ff007a;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/* Main Content */
+.panel-main {
+  width: 85%;
+  padding: 2%;
+  background-color: #f8f8f8;
+}
+
+.panel-title {
+  font-size: 2em;
+  margin-bottom: 2%;
+}
+
+/* Table */
+.panel-student-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid #e0e0e4;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 2%;
+
+  th,
+  td {
+    padding: 0.5% 1%;
+    font-size: 16px;
+    border-bottom: 1px solid #e0e0e4;
+    text-align: left;
+  }
+
+  th {
+    background-color: #f2f2f2;
+    font-weight: 600;
+  }
+}
+
+/* Email Cell */
+.panel-email-cell {
+  justify-content: space-between;
+  align-items: center;
+
+  i {
+    cursor: pointer;
+    float: inline-end;
+    color: #888;
+  }
+}
+
+/* Pagination */
+.panel-pagination {
+  display: flex;
+  align-items: center;
+  gap: 1%;
+  margin-left: 36%;
+  margin-top: 2%;
+
+  a {
+    text-decoration: none;
+    padding: 0.5% 1.2%;
+    border-radius: 5px;
+    color: #333;
+
+    &.active {
+      background-color: #5E328B;
+      color: #fff;
+    }
+  }
+}

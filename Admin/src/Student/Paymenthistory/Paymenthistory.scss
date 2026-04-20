@@ -1,0 +1,367 @@
+$font-family: 'Segoe UI', sans-serif;
+$color-black: #0f0f0f;
+$color-dark-gray: #333;
+$color-light-gray: #fafafa;
+$color-purple: #5E328B;
+$color-purple-dark: #5e2ca5;
+$color-green: #1db954;
+$color-green-dark: #00aa55;
+$color-orange: #ffaa00;
+$color-red: #cc0000;
+$color-purple-light: #F0E8F5;
+$color-background: #FAF7FC;
+$color-border: #e0e0e4;
+$color-btn-export-bg: #8543ff;
+$color-btn-export-bg-hover: #7338e2;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: $font-family;
+}
+
+body {
+  background-color: $color-light-gray;
+}
+
+.payment-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+
+  .payment-sidebar {
+    width: 250px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: white;
+    border-right: 1px solid white;
+
+    &-logo {
+      background-color: white;
+      padding: 1.5vw 1.5vw 1vw;
+
+      .payment-logo {
+        font-size: 22px;
+        font-weight: bold;
+        color: $color-black;
+        display: flex;
+        align-items: center;
+        gap: 0.6vw;
+        padding-top: 4px;
+
+        img {
+          width: auto;
+          object-fit: contain;
+        }
+      }
+    }
+
+    &-content {
+      flex-grow: 1;
+      border-radius: 10px;
+      margin: auto;
+      background-color: $color-background;
+      padding: 0.5vw 1.5vw;
+      width: 88%;
+      overflow-y: auto;
+
+      .payment-section-title {
+        font-weight: bold;
+        font-size: 1vw;
+        margin-bottom: 0.5vw;
+        color: black;
+      }
+
+      .payment-student-name {
+        color: $color-purple;
+        font-size: 0.95vw;
+        margin-bottom: 1vw;
+      }
+
+      .payment-sidebar-nav {
+        a {
+          display: block;
+          padding: 0.8vw 1vw;
+          border-radius: 10px;
+          color: #111827;
+          text-decoration: none;
+          font-size: 0.95vw;
+
+          &.active {
+            background-color: $color-purple-light;
+            color: black;
+            font-weight: 600;
+          }
+        }
+      }
+    }
+
+    &-logout {
+      background-color: white;
+      padding: 1.2vw 1.5vw;
+
+      .logout {
+        color: #ff007a;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 16px;
+        margin-left: 10px;
+        display: inline-block;
+      }
+    }
+  }
+
+  .payment-main {
+    flex: 1;
+    padding: 30px;
+    overflow: hidden;
+
+    .payment-header {
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+
+      h1 {
+        font-size: 24px;
+        color: $color-dark-gray;
+      }
+
+      .payment-filters-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        flex-wrap: wrap;
+        margin-top: 10px;
+        gap: 20px;
+
+        .payment-filters-left {
+          display: flex;
+          gap: 20px;
+
+          .payment-filter-item {
+            display: flex;
+            gap: 6px;
+            font-size: 14px;
+
+            &-inline {
+              display: flex;
+              align-items: center;
+              gap: 8px;
+              font-size: 14px;
+
+              label {
+                font-weight: 500;
+                color: $color-dark-gray;
+              }
+
+              .payment-input-with-icon {
+                position: relative;
+                width: 140px;
+
+                i {
+                  position: absolute;
+                  left: 15px;
+                  top: 50%;
+                  transform: translateY(-50%);
+                  color: #555;
+                  font-size: 14px;
+                  pointer-events: none;
+                  z-index: 2;
+                }
+
+                input[type='date'] {
+                  width: 100%;
+                  padding: 8px 12px 8px 36px; // left padding for icon
+                  border-radius: 8px;
+                  border: 1px solid #f4f1fa;
+                  background-color: #f4f1fa;
+                  font-size: 14px;
+                  color: $color-dark-gray;
+                  outline: none;
+                  cursor: pointer;
+
+                  &::-webkit-calendar-picker-indicator {
+                    opacity: 0;
+                    position: absolute;
+                    right: 0;
+                    width: 100%;
+                    height: 100%;
+                    cursor: pointer;
+                  }
+                }
+              }
+            }
+          }
+        }
+
+        .payment-filters-right {
+          display: flex;
+          gap: 10px;
+
+          .btn {
+            padding: 8px 14px;
+            border-radius: 8px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+
+            &.request-btn {
+              border: 1px solid $color-green;
+              color: $color-green;
+              background: transparent;
+
+              &:hover {
+                background-color: #e8f9f0;
+              }
+            }
+
+            &.export-btn {
+              background-color: $color-btn-export-bg;
+              color: white;
+              border: none;
+
+              &:hover {
+                background-color: $color-btn-export-bg-hover;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .payment-table-wrapper {
+      margin-top: 18px;
+      overflow-x: auto;
+      border-radius: 10px;
+      border: 1px solid $color-border;
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: #f8f8f8;
+        border: 1px solid $color-border;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 0 5px rgba(0, 0, 0, 0.05);
+
+        thead {
+          font-weight: 600;
+          border: 1px solid $color-border;
+          color: #444;
+
+          th {
+            text-align: left;
+            padding: 6px 20px;
+            font-size: 14px;
+            border-bottom: 1px solid $color-border;
+
+            &:nth-child(5),
+            &:nth-child(7) {
+              padding-left: 70px;
+            }
+          }
+        }
+
+        tbody {
+          tr {
+            border-bottom: 1px solid #eee;
+
+            &:hover {
+              background-color: #f9f9ff;
+            }
+
+            &:nth-child(even) {
+              background-color: $color-light-gray;
+            }
+          }
+
+          td {
+            font-size: 14px;
+            color: $color-dark-gray;
+            border-bottom: 1px solid $color-border;
+            padding: 2px 20px;
+            text-align: left;
+
+            &:nth-child(5),
+            &:nth-child(7) {
+              padding-left: 70px;
+            }
+
+            &.amount {
+              &.green {
+                color: $color-green-dark;
+              }
+              &.orange {
+                color: $color-orange;
+              }
+              &.red {
+                color: $color-red;
+              }
+            }
+
+            &.status {
+              &.success {
+                color: $color-green-dark;
+                font-weight: 600;
+              }
+              &.incomplete {
+                color: $color-orange;
+                font-weight: 600;
+              }
+              &.due {
+                color: $color-red;
+                font-weight: 600;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .receipt-btn {
+      padding: 6px 10px;
+      background-color: #f8f8f8;
+      border: 1px solid $color-purple;
+      border-radius: 6px;
+      font-size: 13px;
+      cursor: pointer;
+      color: $color-purple;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: 0.3s ease;
+
+      &:hover {
+        background-color: #f3eaff;
+      }
+    }
+
+    .payment-pagination {
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      font-size: 14px;
+
+      a {
+        text-decoration: none;
+        color: #444;
+        padding: 6px 10px;
+        border-radius: 6px;
+        transition: 0.3s;
+
+        &.payment-active {
+          background-color: $color-purple-dark;
+          color: white;
+        }
+      }
+    }
+  }
+}

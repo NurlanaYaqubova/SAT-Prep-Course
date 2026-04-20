@@ -1,0 +1,249 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #f8f8f8;
+  color: #111;
+}
+
+.select3-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.select3-sidebar {
+  width: 220px;
+  background: white;
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+.select3-nav {
+    margin-top: 0px;
+
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      margin-bottom: 220%;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .select3-nav-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      margin: 0 6px;
+      border-radius: 10px;
+      color: #1f2a37;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+
+      i {
+        width: 18px;
+        text-align: center;
+      }
+
+      span {
+        font-size: 14px;
+        font-weight: 500;
+      }
+
+      &:hover {
+        background: #f3e8ff; // light purple on hover
+        color: #111827;
+      }
+    }
+
+    .select3-nav-item.active {
+      background: #f1e7ff; // active background similar to screenshot
+      color: #5c2d91; // primary purple text
+
+      i {
+        color: #5c2d91;
+      }
+    }
+  }
+  .select3-logo {
+    font-size: 1.5rem;
+    margin-left: 10px;
+
+    img {
+      margin-right: 0.4rem;
+    }
+  }
+
+  nav {
+    ul {
+      list-style: none;
+
+      li {
+        margin-bottom: 1rem;
+
+        a {
+          text-decoration: none;
+          color: #333;
+          font-weight: 500;
+        }
+      }
+    }
+  }
+
+  .create-btn {
+    background: #e9ddfc;
+    color: #5b3cc4;
+    border: none;
+    padding: 0.8rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 2rem;
+
+    &:hover {
+      background: #d9c8fa;
+    }
+  }
+
+  .logout {
+    color: #ff007a;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: 10px;
+    font-size: 16px;
+    text-decoration: none;
+
+    i {
+      margin-right: 0.4rem;
+    }
+  }
+}
+
+/* Main Content */
+.select3-main-content {
+  flex: 1;
+  padding: 2rem 3rem;
+
+  h1 {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .step {
+    color: black;
+    margin-bottom: 2rem;
+    font-size: 16px;
+  }
+
+  /* Editor */
+  .select3-editor {
+    label {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    .select3-toolbar {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      border: 1px solid #ddd;
+      border-radius: 8px 8px 0 0;
+      padding: 0.5rem 1rem;
+      background: #fafafa;
+      font-size: 0.9rem;
+      color: #444;
+
+      .toolbar-select {
+        border: none;
+        background: transparent;
+        font-weight: 500;
+        cursor: pointer;
+        outline: none;
+      }
+
+      .toolbar-btn {
+        border: none;
+        background: transparent;
+        cursor: pointer;
+        font-weight: 700;
+        padding: 0 0.3rem;
+        font-size: 1rem;
+        color: #444;
+        user-select: none;
+        transition: color 0.2s ease;
+
+        &:hover {
+          color: #5b3cc4;
+        }
+
+        img {
+          width: 18px;
+          height: 18px;
+        }
+      }
+    }
+
+    .select3-text-editor {
+      border-top: none;
+      border: 1px solid #ddd;
+      border-radius: 0 0 8px 8px;
+      min-height: 250px;
+      padding: 1rem;
+      color: #555;
+      outline: none;
+    }
+  }
+
+  /* Form Layout */
+  .select3-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin: 2rem 0 3rem;
+
+    .select3-form-group {
+      label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 0.3rem;
+      }
+
+      input,
+      select {
+        width: 100%;
+        padding: 0.7rem;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        font-size: 0.95rem;
+      }
+    }
+  }
+
+  /* Button */
+  .add-btn {
+    background: #5E328B;
+    color: #fff;
+    border: none;
+    padding: 0.9rem 1.8rem;
+    border-radius: 99px;
+    margin-top: 30px;
+    width: 15%;
+    margin-left: 83%;
+    cursor: pointer;
+    font-weight: 600;
+
+    &:hover {
+      background: #472fa0;
+    }
+  }
+}

@@ -1,5 +1,5 @@
 import { createContext, useContext, useRef } from "react";
-import { RefObject } from "react";
+import type { RefObject } from "react";
 type NavigationContextType = {
   resultsRef: RefObject<HTMLDivElement | null>;
   teachersRef: RefObject<HTMLDivElement | null>;

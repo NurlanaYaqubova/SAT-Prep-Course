@@ -1,0 +1,76 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+.upload-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; 
+  width: 100vw;
+  background-color: #f9f9fb;
+}
+
+.upload-dialog {
+  background-color: #ffffff;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  max-width: 490px;
+
+  h2 {
+    margin-top: 0;
+    font-size: 20px;
+    font-weight: 600;
+  }
+
+  p {
+    font-size: 14px;
+    color: #444;
+    margin: 16px 0 24px;
+  }
+
+  .quiz-name {
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    padding: 12px 0;
+    font-size: 14px;
+    color: #111;
+    text-align: left;
+    font-weight: bold;
+  }
+
+  .upload-buttons {
+    margin-top: 24px;
+    display: flex;
+    justify-content: space-between;
+
+    .btn {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      flex: 1;
+      margin: 0 8px;
+
+      &-cancel {
+        background-color: #e0e0e4;
+        font-weight: 600;
+        color: #333;
+      }
+
+      &-confirm {
+        background-color: #5f259f;
+        color: white;
+        font-weight: 600;
+      }
+    }
+  }
+}

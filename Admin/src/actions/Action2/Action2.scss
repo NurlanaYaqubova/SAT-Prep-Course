@@ -1,0 +1,38 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body,
+html {
+    height: 100%;
+    font-family: 'Arial', sans-serif;
+    background-color: white;
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    text-align: center;
+    padding: 20px;
+
+    .illustration {
+        max-width: 80vw;
+    }
+
+    h1 {
+        font-weight: 600;
+        font-size: 22px;
+        color: #000;
+    }
+
+    p {
+        color: grey;
+        font-size: 15px;
+    }
+}

@@ -1,0 +1,160 @@
+// body,
+// html {
+//   margin: 0;
+//   padding: 0;
+//   height: 100%;
+//   font-family: sans-serif;
+//   background-color: #f8f8f8;
+// }
+
+.first-container {
+  display: flex;
+  height: 100vh;
+}
+
+.first-sidebar {
+  width: 220px;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 20px;
+  border-right: 1px solid white;
+
+  .first-logo {
+    display: flex;
+    align-items: center;  // Şəkil və yazı dikey mərkəzləşir
+    gap: 10px;
+    padding: 5px 10px;
+    margin-bottom: 22px;
+    font-size: 24px;
+    font-weight: bold;
+    font-family: sans-serif;
+    color: #0a0d12;
+
+    img {
+      margin-top: 0;
+    }
+
+    span {
+      margin-top: 0;
+    }
+  }
+
+  .first-nav {
+    margin-top: 0;
+
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .first-nav-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      margin: 0 6px;
+      border-radius: 10px;
+      color: #1f2a37;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+
+      i {
+        width: 18px;
+        text-align: center;
+        color: #6b7280;
+      }
+
+      span {
+        font-size: 14px;
+        font-weight: 500;
+      }
+
+      &:hover {
+        background: #f3e8ff; // light purple on hover
+        color: #111827;
+      }
+    }
+
+    .nav-item.active {
+      background: #f1e7ff; // active background similar to screenshot
+      color: #5c2d91; // primary purple text
+
+      i {
+        color: #5c2d91;
+      }
+    }
+  }
+
+  .first-logout {
+    background: none;
+    border: none;
+    color: #ff007a;
+    cursor: pointer;
+    text-align: left;
+    font-size: 16px;
+    margin-left: 10px;
+    margin-top: auto;
+
+    &:hover {
+      color: #c2185b; // hover effekti
+    }
+  }
+}
+
+.first-main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 40px 80px; // daha geniş content, sağ-sol daha çox açılır
+
+  .first-header {
+    display: flex;
+    justify-content: space-between; // h1 solda, button sağda
+    align-items: center;
+    width: 100%;
+
+    h1 {
+      margin: 0;
+      font-size: 20px;
+    }
+
+    button {
+      margin-right: 0;
+    }
+
+    .first-add-question {
+      background: #5c2d91;
+      color: #fff;
+      border: none;
+      border-radius: 20px;
+      padding: 8px 22px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(92,45,145,0.08);
+      transition: background 0.2s;
+      margin-left: 20px;
+      margin-top: 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      &:hover {
+        background: #4a246f;
+      }
+    }
+  }
+
+  .questions-list {
+    flex: 1;
+    margin-top: 20px;
+    // suallar gələcək
+  }
+}

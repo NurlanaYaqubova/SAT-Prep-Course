@@ -1,0 +1,201 @@
+.add3-page {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f8f8f8;
+  color: #333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  /* Sidebar */
+  .add3-sidebar {
+    width: 250px;
+    background-color: white;
+    border-right: 1px solid white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    .add3-nav {
+      margin-top: 30px;
+
+      ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .add3-nav-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 12px;
+        margin: 0 6px;
+        border-radius: 10px;
+        color: #1f2a37;
+        cursor: pointer;
+        transition: background-color 0.2s ease, color 0.2s ease;
+
+        i {
+          width: 18px;
+          text-align: center;
+        }
+
+        span {
+          font-size: 14px;
+          font-weight: 500;
+        }
+
+        &:hover {
+          background: #f3e8ff;
+          color: #111827;
+        }
+      }
+
+      .add3-nav-item--active {
+        background: #f1e7ff;
+        color: #5c2d91;
+
+        i {
+          color: #5c2d91;
+        }
+      }
+    }
+
+    .add3-logo {
+      font-size: 18px;
+      padding-left: 10px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .add3-logout {
+      color: #ff007a;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 600;
+      margin-left: 10px;
+      margin-top: auto;
+      padding-top: 12px;
+    }
+  }
+
+  /* Main Content */
+  .add3-main {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    h1 {
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+
+    .add3-step-title {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 24px;
+    }
+
+    /* Tabs */
+    .add3-tabs {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid #ccc;
+
+      .add3-tab {
+        background: none;
+        border: none;
+        border-bottom: 2px solid transparent;
+        padding: 10px 0;
+        font-size: 14px;
+        cursor: pointer;
+        color: #333;
+
+        &.add3-tab--active {
+          border-bottom: 2px solid #5f259f;
+          color: #5f259f;
+        }
+      }
+    }
+
+    /* Upload Box */
+    .add3-upload-box {
+      flex-grow: 1;
+
+      .add3-upload-title {
+        font-size: 16px;
+        font-weight: 500;
+        margin-bottom: 12px;
+      }
+
+      .add3-drop-area {
+        border: 2px dashed #ccc;
+        border-radius: 10px;
+        padding: 40px;
+        text-align: center;
+        background-color: #fafafa;
+
+        .add3-upload-line {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          gap: 8px;
+
+          p {
+            margin: 0;
+          }
+
+          .add3-upload-icon {
+            margin-top: 40px;
+            background-color: #e0e0e4;
+            width: 40px;
+            height: 40px;
+            border-radius: 100%;
+            font-size: 18px;
+            padding-top: 8px;
+            color: black;
+          }
+        }
+
+        .add3-select-btn {
+          margin-top: 16px;
+          padding: 10px 20px;
+          background-color: #eee;
+          border: none;
+          border-radius: 99px;
+          cursor: pointer;
+          font-weight: 600;
+          font-size: 14px;
+        }
+      }
+    }
+
+    /* Upload Button */
+    .add3-btn-container {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 20px;
+
+      .add3-upload-btn {
+        background-color: #5f259f;
+        color: #fff;
+        padding: 12px 24px;
+        border: none;
+        margin-top: 10px;
+        border-radius: 99px;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+    }
+  }
+}

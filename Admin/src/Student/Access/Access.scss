@@ -1,0 +1,78 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f9f9f9;
+}
+
+.modal-overlay {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  background: rgba(0, 0, 0, 0.03);
+
+  .modal-box {
+    background-color: #fff;
+    padding: 40px;
+    width: 90%;
+    max-width: 480px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    text-align: center;
+
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    .confirm-text {
+      font-size: 1rem;
+      color: #333;
+      line-height: 1.5;
+      margin-bottom: 30px;
+    }
+
+    .button-group {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+
+      .btn {
+        padding: 10px 24px;
+        border-radius: 24px;
+        border: none;
+        cursor: pointer;
+        font-weight: 600;
+        font-size: 0.95rem;
+        transition: all 0.2s ease;
+
+        &.cancel-btn {
+          background-color: #e0e0e4;
+          color: #111;
+          width: 50%;
+
+          &:hover {
+            background-color: #e4e0e7;
+          }
+        }
+
+        &.access-btn {
+          background-color: #5f2d91;
+          color: #fff;
+
+          &:hover {
+            background-color: #4c2477;
+          }
+        }
+      }
+    }
+  }
+}

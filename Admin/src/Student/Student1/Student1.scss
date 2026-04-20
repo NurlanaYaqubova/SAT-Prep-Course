@@ -1,0 +1,196 @@
+.student1-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background-color: #f6f7fb;
+  font-family: "Inter", sans-serif;
+}
+
+/* SIDEBAR */
+.student1-sidebar {
+  width: 260px; // sabit və balanslı
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.student1-sidebar-logo {
+  padding: 20px 20px 0px 20px;
+}
+
+.student1-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: 700;
+
+
+}
+
+.student1-sidebar-content {
+  background: #faf7fc;
+  margin: 16px;
+  height: 660px;
+  padding: 20px 20px 0px 20px;
+  border-radius: 14px;
+}
+
+.student1-section-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.student1-student-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #5e328b;
+  margin-bottom: 20px;
+}
+
+.student1-sidebar-nav a {
+  display: block;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #1f2937;
+  text-decoration: none;
+  transition: background 0.2s;
+
+  &:hover {
+    background: #f3ecfa;
+  }
+
+  &.active {
+    background: #f0e8f5;
+    font-weight: 600;
+  }
+}
+
+.student1-sidebar-logout {
+  padding: 0px 20px;
+}
+
+.student1-logout {
+  color: #ff007a;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* MAIN */
+.student1-main {
+  flex: 1;
+  padding: 32px;
+  overflow-y: auto;
+}
+
+.student1-main h1 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* TABLE */
+.student1-table-container {
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid #ececf1;
+  overflow: hidden;
+}
+
+.student1-table {
+  width: 100%;
+  border-collapse: collapse;
+  
+  td {
+    padding: 3.5px 16px;
+    font-size: 14px;
+    border-bottom: 1px solid #ececf1;
+  }
+
+  th {
+    background: #f9fafb;
+    padding: 2px 16px;
+    font-weight: 600;
+      font-size: 14px;
+    border-bottom: 1px solid #ececf1;
+  }
+
+  tbody tr:hover {
+    background: #faf7fc;
+  }
+}
+
+/* TAGS */
+.student1-module {
+  background: #e5e7eb;
+  padding: 6px 64px;
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+.student1-tag {
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+
+  &.easy {
+    background: #34c759;
+    padding: 6px 64px;
+    color: #fff;
+  }
+
+  &.medium {
+    background: #facc15;
+    padding: 6px 64px;
+    color: #1f2937;
+    
+  }
+}
+
+/* ICON */
+.student1-icon-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 10px;
+  background: #f9fafb;
+  border: 1px solid #5c2d91;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+
+  i {
+    color: #5c2d91;
+  }
+}
+
+/* PAGINATION */
+.student1-pagination {
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+
+  a,
+  span {
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    text-decoration: none;
+    color: #4b5563;
+  }
+
+  a.active {
+    background: #5c2d91;
+    color: #fff;
+  }
+
+  a.disabled {
+    color: #9ca3af;
+    pointer-events: none;
+  }
+}

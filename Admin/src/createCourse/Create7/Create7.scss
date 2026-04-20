@@ -1,0 +1,274 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.layout {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 30px 20px;
+.nav {
+    margin-top: 30px;
+
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      margin-bottom: 230%;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      margin: 0 6px;
+      border-radius: 10px;
+      color: #1f2a37;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+
+      i {
+        width: 18px;
+        text-align: center;
+      }
+
+      span {
+        font-size: 14px;
+        font-weight: 500;
+      }
+
+      &:hover {
+        background: #f3e8ff; // light purple on hover
+        color: #111827;
+      }
+    }
+
+    .nav-item.active {
+      background: #f1e7ff; // active background similar to screenshot
+      color: #5c2d91; // primary purple text
+
+      i {
+        color: #5c2d91;
+      }
+    }
+  }
+  .logo {
+    font-size: 22px;
+    font-weight: bold;
+    padding: 20px 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    i {
+      font-size: 24px;
+    }
+  }
+
+  .logout {
+    color: #ff007a;
+    text-decoration: none;
+    font-weight: 600;
+    display: flex;
+    margin-left: 10px;
+    align-items: center;
+    gap: 8px;
+  }
+}
+
+.content {
+  flex: 1;
+  padding: 40px 60px;
+
+  h1 {
+    font-size: 26px;
+    margin-bottom: 30px;
+  }
+}
+
+.step-progress-bar {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+
+  .step {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+
+    .circle {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background-color: #e0e0e4;
+      border: 3px solid #e0e0e4;
+      z-index: 2;
+    }
+
+    &.active {
+      .circle {
+        background-color: #5c2d91;
+        border-color: #5c2d91;
+      }
+
+      .label {
+        color: #5c2d91;
+        font-weight: 500;
+      }
+    }
+
+    .label {
+      margin-top: 10px;
+      font-size: 13px;
+      color: #999;
+    }
+  }
+
+  .line {
+    height: 2px;
+    background-color: #e0e0e4;
+    flex: 1;
+    margin: 0 -18%;
+    margin-bottom: 25px;
+  }
+}
+
+.module-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+
+  h2 {
+    font-size: 18px;
+  }
+
+  .create-module {
+    background: #5c2d91;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:hover {
+      background: #4a2380;
+    }
+  }
+}
+
+.module-list {
+  list-style: none;
+
+  .module-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+    padding: 12px 20px;
+    margin-bottom: 10px;
+    font-size: 14px;
+
+    span {
+      color: #777;
+    }
+
+    .module-actions {
+      display: flex;
+      gap: 15px;
+
+      i {
+        color: #777;
+        cursor: pointer;
+
+        &:hover {
+          color: #5c2d91;
+        }
+      }
+    }
+  }
+}
+
+.pagination {
+  margin-top: 9%;
+  display: flex;
+  margin-left: 30%;
+  align-items: center;
+  gap: 10px;
+
+  button {
+    background: white;
+    border: 1px solid #eaeaea;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+
+    &:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    &.active {
+      background: #5c2d91;
+      color: white;
+      border-color: #5c2d91;
+    }
+  }
+
+  span {
+    font-weight: bold;
+  }
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 30px;
+
+  .cancel {
+    background: #e0e0e0;
+    color: #333;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .next {
+    background: #5c2d91;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:hover {
+      background: #4a2380;
+    }
+  }
+}

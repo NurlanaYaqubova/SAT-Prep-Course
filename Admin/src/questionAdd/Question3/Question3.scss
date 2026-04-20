@@ -1,0 +1,287 @@
+/* Scope Question3 styles */
+.q3-container {
+  font-family: Arial, sans-serif;
+  background: #f8f8f8;
+  color: black;
+  overflow: hidden;
+  min-height: 100vh;
+}
+
+.q3-container .sidebar {
+  width: 250px;
+  height: 100vh; /* 100% ekran boyu */
+  position: fixed; /* Sabit olaraq ekranın sol tərəfində qalacaq */
+  top: 0;
+  left: 0;
+  background-color: white;
+  padding: 20px;
+  border-right: 1px solid white;
+  display: flex;
+  flex-direction: column;
+
+  .nav {
+      margin-top: 0;
+
+      ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .nav-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 12px;
+        margin: 0 6px;
+        border-radius: 10px;
+        color: #1f2a37;
+        cursor: pointer;
+        transition: background-color 0.2s ease, color 0.2s ease;
+
+        i {
+          width: 18px;
+          text-align: center;
+          color: #6b7280;
+        }
+
+        span {
+          font-size: 14px;
+          font-weight: 500;
+        }
+
+        &:hover {
+          background: #f3e8ff; // light purple on hover
+          color: #111827;
+        }
+      }
+
+      .nav-item.active {
+        background: #f1e7ff; // active background similar to screenshot
+        color: #5c2d91; // primary purple text
+
+        i {
+          color: #5c2d91;
+        }
+      }
+    }
+  }
+    .logout {
+      background: none;
+      border: none;
+      color: #ff007a;
+      cursor: pointer;
+      text-align: left;
+      font-size: 16px;
+      margin-left: 10px;
+      margin-top: auto;
+
+      &:hover {
+        color: #c2185b; // hover effekti
+      }
+    }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 20px;
+    color: #5c2d91;
+    margin-top: 20px;
+    cursor: pointer;
+
+    span {
+      color: black;
+      margin-left: 3px;
+    }
+
+    i {
+      font-size: 24px;
+    }
+  }
+  h1 {
+    font-size: 21px;
+    font-weight: bold;
+    display: flex;
+    margin-bottom: 32px;
+    margin-top: 20px;
+    align-items: center;
+    gap: 8px;
+    margin-left: 10px;
+  }
+
+  .logout {
+    background: none;
+    border: none;
+    color: #ff007f;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0;
+  }
+.q3-container .main {
+  margin-left: 250px; /* Sidebar-ın genişliyi qədər boşluq */
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  background-color: #f8f8f8;
+
+  h2 {
+    margin: 0 0 25px 0;
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-left: 10px;
+  }
+
+  /* Tab buttons */
+  .tab-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+
+    .tab {
+      background-color: #f8f8f8;
+      border: none;
+      padding: 8px 16px;
+      border: 1px solid #e0e0e4;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+      color: #333;
+      transition: background-color 0.3s ease;
+
+      &.active,
+      &:hover {
+        background-color: #5c2d91;
+        color: white;
+      }
+    }
+  }
+
+  /* Content area */
+  .content-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; /* Dikeydə və yatayda mərkəz */
+    gap: 20px;
+    margin-bottom: 40px;
+    transition: all 0.3s ease; /* Keçid animasiyası */
+
+    .question-image {
+      width: 20%; /* Faizlə genişlik */
+      height: auto; /* Hündürlük avtomatik olaraq hesablanacaq */
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .question-text {
+      font-size: 16px;
+      width: 70%;
+      line-height: 1.6;
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 8px;
+      border: 1px solid #ddd;
+    }
+
+    /* Layout dəyişiklikləri */
+    &.up-view {
+      flex-direction: column-reverse; /* Mətn yuxarı, şəkil aşağı */
+    }
+
+    &.default-view {
+      flex-direction: column; /* Şəkil yuxarı, mətn aşağı */
+    }
+
+    &.grid-view {
+      display: flex;
+      flex-direction: row; /* Şəkil solda, mətn sağda */
+      gap: 20px; /* Şəkil və mətn arasındakı məsafə */
+      justify-content: center; /* Ortaya mərkəzləşdir */
+    }
+
+    &.down-view {
+      flex-direction: column-reverse;
+    }
+
+    &.right-view {
+      flex-direction: row-reverse;
+    }
+  }
+
+  /* View toggle buttons */
+  .view-toggle {
+    position: absolute;
+    margin-top: 60px;
+    right: 40px;
+    display: flex;
+    gap: 10px;
+
+    button {
+      background: none;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      padding: 6px 10px;
+      cursor: pointer;
+      color: #555;
+      font-size: 18px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+
+      &:hover,
+      &:focus {
+        background-color: #5c2d91;
+        color: white;
+        outline: none;
+      }
+    }
+  }
+
+  /* Buttons Cancel / Next */
+  .button-group {
+    margin-top: 12%;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+
+    button {
+      padding: 10px 26px;
+      font-size: 16px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    button.cancel {
+      background: #e0e0e4;
+      color: #444;
+      border-radius: 99px;
+      transition: background-color 0.25s ease;
+    }
+
+    button.cancel:hover {
+      background: #e0e0e0;
+    }
+
+    button.next {
+      background: #5c2d91;
+      border-radius: 99px;
+      color: white;
+      transition: background-color 0.25s ease;
+    }
+
+    button.next:hover {
+      background: #4a246f;
+    }
+  }
+}

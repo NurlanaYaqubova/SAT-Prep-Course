@@ -15,6 +15,7 @@ export const mockCourses = [
     level: "Mid-level",
     image: cardImage,
     days: "1,3,5",
+    description: "SAT imtahanı üçün İngilis dili kursu.",
   },
   {
     id: 2,
@@ -30,6 +31,7 @@ export const mockCourses = [
     level: "Mid-level",
     image: cardImage,
     days: "1,3,5",
+    description: "Riyaziyyata giriş kursu.",
   },
   {
     id: 3,
@@ -45,6 +47,7 @@ export const mockCourses = [
     level: "Mid-level",
     image: cardImage,
     days: "1,3,5",
+    description: "SAT imtahanı üçün İngilis dili kursu.",
   },
   {
     id: 4,
@@ -60,6 +63,7 @@ export const mockCourses = [
     level: "Junior",
     image: cardImage,
     days: "1,3,5",
+    description: "SAT imtahanı üçün riyaziyyat kursu.",
   },
   {
     id: 5,
@@ -75,6 +79,7 @@ export const mockCourses = [
     level: "Junior",
     image: cardImage,
     days: "1,3,5",
+    description: "SAT imtahanı üçün İngilis dili kursu.",
   },
   {
     id: 6,
@@ -90,6 +95,7 @@ export const mockCourses = [
     level: "Mid-level",
     image: cardImage,
     days: "1,3,5",
+    description: "Riyaziyyata giriş kursu.",
   },
   {
     id: 7,
@@ -105,6 +111,7 @@ export const mockCourses = [
     level: "Junior",
     image: cardImage,
     days: "1,3,5",
+    description: "SAT imtahanı üçün riyaziyyat kursu.",
   },
   {
     id: 8,
@@ -120,6 +127,7 @@ export const mockCourses = [
     level: "Mid-level",
     image: cardImage,
     days: "1,3,5",
+    description: "Riyaziyyata giriş kursu.",
   },
   {
     id: 9,
@@ -135,5 +143,6 @@ export const mockCourses = [
     level: "Senior",
     image: cardImage,
     days: "1,3,5",
+    description: "SAT imtahanı üçün İngilis dili kursu.",
   },
 ];
