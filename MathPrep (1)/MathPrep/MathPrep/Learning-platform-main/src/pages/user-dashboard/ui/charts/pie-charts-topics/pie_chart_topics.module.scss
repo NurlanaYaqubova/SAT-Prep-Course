@@ -1,0 +1,58 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  &__labels {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+  }
+
+  &__label {
+    font-family: Montserrat;
+    background-color: #f5f5f5;
+    border: 1px solid #ddd;
+    border-radius: 999px;
+    padding: 0.3rem 0.6rem;
+    font-size: 12px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+    &--active {
+      background-color: rgba(94, 50, 139, 1);
+      color: white;
+      border-color: rgba(94, 50, 139, 1);
+    }
+  }
+
+  &__charts {
+    position: relative;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+  }
+
+  &__secondChart {
+    position: absolute;
+    left: 30%;
+    top: 17%;
+  }
+
+  &__topicTitle {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 16px;
+    font-family: Montserrat;
+  }
+
+  svg path {
+    outline: none;
+  }
+
+  svg *:focus {
+    outline: none;
+  }
+}

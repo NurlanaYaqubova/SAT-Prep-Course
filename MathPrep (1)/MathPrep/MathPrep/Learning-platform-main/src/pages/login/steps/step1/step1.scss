@@ -1,0 +1,163 @@
+.step1 {
+  h2 {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 1.6rem;
+    line-height: 32px;
+    letter-spacing: 0px;
+    color: #0d141c;
+    position: absolute;
+    top: -4rem;
+    left: 50%;
+    transform: translate(-50%);
+    text-align: center;
+    img {
+      width: 1.3rem;
+      height: 1.3rem;
+    }
+  }
+  width: 38.25rem;
+  background-color: rgba(255, 255, 255, 1);
+  padding: 1.5rem;
+  border-radius: 1rem;
+  position: relative;
+  top: 5rem;
+
+  left: 50%;
+  transform: translate(-50%);
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  &_title {
+    text-align: center;
+    font-family: Montserrat, sans-serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+    line-height: 100%;
+    color: rgba(23, 23, 23, 1);
+    margin-bottom: 0.7rem;
+  }
+  &_switch {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 1rem;
+    line-height: 100%;
+    text-align: center;
+    color: rgba(143, 146, 161, 1);
+
+    span {
+      color: rgb(131, 11, 131);
+    }
+  }
+  &_form {
+    display: grid;
+    align-content: space-between;
+    &_content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      label {
+        padding-bottom: 1rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.8rem;
+        border-bottom: 1px solid rgba(143, 146, 161, 0.1);
+        font-family: Montserrat;
+        font-weight: 600;
+        font-size: 0.87rem;
+        line-height: 1.25rem;
+        letter-spacing: 0px;
+        color: rgba(143, 146, 161, 1);
+        position: relative;
+        .error {
+          display: flex;
+          color: red;
+        }
+        .invalid {
+          color: red;
+          position: absolute;
+          bottom: -0.2rem;
+          font-size: 0.75rem;
+        }
+        input:-webkit-autofill {
+          -webkit-box-shadow: 0 0 0px 1000px white inset !important;
+          box-shadow: 0 0 0px 1000px white inset !important;
+          -webkit-text-fill-color: #000 !important; // или нужный тебе цвет текста
+        }
+        input {
+          border: none;
+          font-family: Montserrat;
+          font-weight: 500;
+          font-size: 0.87rem;
+          outline: none;
+          background-color: transparent;
+          &::placeholder {
+            font-family: Montserrat;
+            font-size: 0.87rem;
+            line-height: 1.25rem;
+            font-weight: 500;
+            color: rgba(143, 146, 161, 1);
+          }
+        }
+        select {
+          border: none;
+          font-family: Montserrat;
+          font-weight: 500;
+          font-size: 0.87rem;
+          outline: none;
+          color: rgba(143, 146, 161, 1);
+          user-select: none;
+          option {
+            color: black;
+          }
+        }
+      }
+    }
+    &_bottom {
+      margin-top: 1.5rem;
+      &_checkbox {
+        font-family: Montserrat;
+        font-weight: 600;
+        font-size: 0.75rem;
+        line-height: 1.25rem;
+        color: rgba(143, 146, 161, 1);
+        display: flex;
+        gap: 0.3rem;
+        align-items: center;
+        flex-wrap: wrap;
+        .error {
+          display: flex;
+          color: red;
+          font-size: 1rem;
+        }
+        input {
+          width: 0.8rem;
+          height: 0.8rem;
+          margin-right: 0.5rem;
+          background-color: transparent;
+        }
+        input:-webkit-autofill {
+          -webkit-box-shadow: 0 0 0px 1000px white inset !important;
+          box-shadow: 0 0 0px 1000px white inset !important;
+          -webkit-text-fill-color: #000 !important; // или нужный тебе цвет текста
+        }
+      }
+      button {
+        margin-top: 2rem;
+        width: 100%;
+        background-color: rgba(247, 37, 133, 1);
+        border: none;
+        color: white;
+        font-family: Montserrat, sans-serif;
+        font-weight: 600;
+        font-size: 0.8rem;
+        line-height: 1.25rem;
+        text-align: center;
+        padding: 0.5rem 0;
+        border-radius: 1rem;
+        cursor: pointer;
+      }
+    }
+  }
+}

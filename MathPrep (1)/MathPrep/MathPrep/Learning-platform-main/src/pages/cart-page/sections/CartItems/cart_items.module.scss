@@ -1,0 +1,25 @@
+.items {
+  min-height: 25rem;
+  width: 100%;
+  &_counter {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 1rem;
+    color: rgba(42, 43, 63, 1);
+    margin-bottom: 2rem;
+  }
+  &_container {
+    max-width: 60rem;
+    margin-top: 1rem;
+    user-select: none;
+  }
+  &_empty {
+    text-align: center;
+    display: block;
+    &_image {
+      width: 15rem;
+      height: 15rem;
+    }
+  }
+}

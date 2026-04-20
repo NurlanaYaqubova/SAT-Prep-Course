@@ -1,0 +1,139 @@
+.summary {
+  width: 50%;
+  background-color: rgba(247, 244, 249, 1);
+  padding: 3rem 6.6rem;
+  h3 {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 1.5rem;
+    line-height: 1.6rem;
+    letter-spacing: -2%;
+    color: rgba(10, 13, 19, 1);
+    height: 2.2rem;
+    border-bottom: 1px solid rgba(172, 172, 172, 1);
+    margin-bottom: 1.5rem;
+  }
+  &_item {
+    width: 100%;
+    height: 5.9rem;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+    &_left {
+      display: flex;
+      gap: 1rem;
+      &_image {
+        width: 7.5rem;
+        height: 4.25rem;
+        img {
+          width: 100%;
+          object-fit: cover;
+        }
+      }
+      .content {
+        width: 16rem;
+        &_title {
+          font-family: Montserrat;
+          font-weight: 500;
+          font-size: 1rem;
+          line-height: 1.26rem;
+          color: rgb(19, 13, 10);
+        }
+      }
+    }
+    &_right {
+      width: 5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: end;
+      justify-content: start;
+      gap: 1.5rem;
+      .icon {
+        font-size: 1.3rem;
+        color: rgba(173, 173, 173, 1);
+        cursor: pointer;
+      }
+      span {
+        font-size: 1.5rem;
+        font-family: Montserrat;
+        font-weight: 500;
+        font-size: 1.1rem;
+        line-height: 1.26rem;
+        color: rgba(10, 13, 19, 1);
+      }
+    }
+  }
+
+  &_totals {
+    border-top: 1px solid rgba(172, 172, 172, 1);
+    padding: 1.5rem 0;
+    &_monthly {
+      display: flex;
+      justify-content: space-between;
+      font-family: Montserrat;
+      font-weight: 500;
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+    &_promo {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: Montserrat;
+      margin-bottom: 1rem;
+
+      p {
+        font-weight: 500;
+        font-size: 1rem;
+      }
+      span {
+        font-weight: 500;
+        font-size: 1rem;
+        color: red;
+      }
+    }
+    &_taxes {
+      display: flex;
+      justify-content: space-between;
+      font-family: Montserrat;
+      font-weight: 500;
+      font-size: 1rem;
+      line-height: 1.25rem;
+      margin-bottom: 1rem;
+    }
+    &_total {
+      padding: 1.5rem 0;
+      border-top: 1px solid rgba(172, 172, 172, 1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      .left {
+        p {
+          font-family: Montserrat;
+          font-weight: 500;
+          font-size: 1rem;
+          line-height: 0.75rem;
+          color: rgba(10, 13, 19, 1);
+          margin-bottom: 0.3rem;
+        }
+        span {
+          font-family: Montserrat;
+          font-weight: 400;
+          font-size: 0.85rem;
+          line-height: 1.26rem;
+          color: rgba(172, 172, 172, 1);
+        }
+      }
+      .right {
+        p {
+          font-family: Montserrat;
+          font-weight: 500;
+          font-size: 2.2rem;
+          line-height: 1.1rem;
+          color: rgba(10, 13, 19, 1);
+        }
+      }
+    }
+  }
+}

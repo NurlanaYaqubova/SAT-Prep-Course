@@ -1,0 +1,102 @@
+.play {
+  margin-top: 1.5rem;
+  margin-bottom: 2.5rem;
+  &_video {
+    width: 100%;
+    height: 21.8rem;
+    margin-bottom: 1.5rem;
+    video {
+      object-fit: cover;
+      width: 100%;
+      height: 21.8rem;
+      border-radius: 1.5rem;
+    }
+  }
+  &_title {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 1.8rem;
+    line-height: 2.2rem;
+    letter-spacing: -1.3%;
+    color: rgba(20, 21, 34, 1);
+    margin-bottom: 1.5rem;
+  }
+  &_info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    &_author {
+      font-family: Montserrat;
+      font-weight: 500;
+      font-size: 0.85rem;
+      line-height: 1.25rem;
+      letter-spacing: -0.6%;
+      color: rgba(20, 21, 34, 1);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      img {
+        width: 2rem;
+        height: 2rem;
+        border-radius: 50%;
+      }
+      span {
+        color: rgba(156, 156, 164, 1);
+      }
+    }
+    &_reviews {
+      font-family: Montserrat;
+      font-weight: 500;
+      font-size: 0.85rem;
+      line-height: 1.25rem;
+      letter-spacing: -0.6%;
+      color: rgba(20, 21, 34, 1);
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+      .icon {
+        color: rgba(255, 187, 84, 1);
+        font-size: 1.2rem;
+      }
+    }
+  }
+  &_meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    &_left {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      span {
+        display: flex;
+        align-items: center;
+        gap: 0.3rem;
+        font-family: Montserrat;
+        font-weight: 500;
+        font-style: Medium;
+        font-size: 0.75rem;
+        line-height: 1rem;
+        letter-spacing: -0.5%;
+        .icon {
+          color: gray;
+          font-size: 1rem;
+        }
+      }
+    }
+    &_right {
+      .level {
+        font-family: Montserrat;
+        font-weight: 400;
+        font-size: 0.85rem;
+        line-height: 200%;
+        margin-right: 0.3rem;
+      }
+      img {
+        width: 0.77rem;
+        height: 0.77rem;
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+.my-courses_container_main_content {
+  margin-top: 5rem;
+
+  .text {
+    width: 30.75rem;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 148%;
+    letter-spacing: 0%;
+    text-align: center;
+    margin: 0 auto;
+  }
+  .icon {
+    width: 22.5rem;
+    height: 16.87rem;
+    margin: 1rem auto;
+    img {
+      width: 100%;
+      object-fit: cover;
+    }
+  }
+  .button-box {
+    margin-top: 1.5rem;
+    text-align: center;
+    button {
+      cursor: pointer;
+      border: none;
+      padding: 1rem 2rem;
+      font-family: Montserrat;
+      font-weight: 500;
+      font-size: 1rem;
+      line-height: 100%;
+      border-radius: 0.5rem;
+      color: rgba(255, 255, 255, 1);
+      background-color: rgba(247, 37, 133, 1);
+    }
+  }
+}

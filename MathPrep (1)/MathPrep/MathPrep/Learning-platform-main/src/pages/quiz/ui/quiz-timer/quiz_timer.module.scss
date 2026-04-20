@@ -1,0 +1,40 @@
+.timer {
+  width: 7rem;
+  display: flex;
+  align-items: center;
+  position: relative;
+  height: 2.5rem;
+  .hide {
+    padding: 10px 12px;
+    border-radius: 4px;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 100%;
+    text-transform: none;
+    color: rgba(255, 255, 255, 1);
+    background-color: rgba(247, 37, 133, 1);
+    position: absolute;
+    right: 0;
+    transition: 0.2s ease-in-out;
+  }
+  .clock {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 21px;
+    color: black;
+    user-select: none;
+    position: absolute;
+    left: 0;
+    transition: 0.2s ease-in-out;
+    opacity: 1;
+  }
+  .active-clock {
+    transform: translate(50%);
+    opacity: 0;
+  }
+  .active-hide {
+    transform: translate(-50%);
+  }
+}

@@ -1,0 +1,116 @@
+.filters-sidebar {
+  width: 25%;
+  overflow: hidden;
+  background-color: #fff;
+  padding: 0.5rem;
+  border: 1px solid #e5e7eb;
+  border-top: none;
+  border-right: none;
+  transition: 0.3s;
+  border-radius: 0 0 0 0.8rem;
+  opacity: 1;
+  position: relative;
+  min-height: 70rem;
+  &_container {
+    width: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+    padding: 1rem 0.5rem;
+
+    &_head {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      user-select: none;
+      text-align: end;
+      .clear {
+        font-family: Montserrat;
+        font-size: 0.87rem;
+        color: rgba(129, 126, 125, 0.822);
+        cursor: pointer;
+        &:hover{
+          color: #3730a3;
+        }
+      }
+    }
+    &_block {
+      user-select: none;
+      margin-bottom: 3rem;
+      width: 18rem;
+      &_head {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-bottom: 1rem;
+        img {
+          width: 1.2rem;
+          height: 1.2rem;
+          object-fit: cover;
+        }
+        .title {
+          font-family: Montserrat, sans-serif;
+          font-weight: 500;
+          font-size: 1rem;
+          line-height: 1.5rem;
+          letter-spacing: 0%;
+          color: #252525;
+          user-select: none;
+        }
+      }
+      .options {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+
+        button {
+          user-select: none;
+          .image {
+            width: 1.8rem;
+            height: 1.8rem;
+            border-radius: 50%;
+
+            img {
+              width: 100%;
+              object-fit: cover;
+            }
+          }
+          display: flex;
+          align-items: center;
+          gap: 0.4rem;
+          border-radius: 0.75rem;
+          padding: 0.5rem;
+          border: 1px solid rgba(229, 231, 235, 1);
+          background-color: white;
+          font-family: Montserrat;
+          font-weight: 400;
+          font-size: 0.85rem;
+          line-height: 1.25rem;
+          text-align: center;
+          color: rgba(0, 0, 0, 1);
+          cursor: pointer;
+
+          &:hover {
+            background-color: #ffeefd00;
+            border-color: #e19ac8;
+            color: #3730a3;
+          }
+        }
+        button.active {
+          background-color: #f9dff6;
+          border-color: #f163bf00;
+          color: #3730a3;
+        }
+      }
+    }
+  }
+  &.hidden {
+    padding: 0;
+    width: 0%;
+    overflow: hidden;
+    opacity: 0;
+    &_container {
+      left: -100%;
+    }
+  }
+}

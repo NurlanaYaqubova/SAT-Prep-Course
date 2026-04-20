@@ -1,0 +1,73 @@
+.review {
+  text-align: center;
+  padding: 2rem;
+  margin-top: 10rem;
+  min-height: 70vh;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 1.5rem 0;
+
+  span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+}
+
+.wrong {
+  color: red;
+}
+.unanswered {
+}
+.forReview {
+  color: #f50057;
+}
+.answered {
+  color: #4caf50;
+}
+
+.questions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin: 1rem 0 2rem;
+}
+
+.question {
+  width: 36px;
+  height: 36px;
+  border: 1px solid black;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 1.5rem;
+
+  button {
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+
+  .back {
+    background-color: white;
+    border: 2px solid black;
+  }
+
+  .submit {
+    background-color: #f50057;
+    color: white;
+    border: none;
+  }
+}

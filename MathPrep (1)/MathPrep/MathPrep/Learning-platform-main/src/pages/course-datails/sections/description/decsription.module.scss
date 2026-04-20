@@ -1,0 +1,32 @@
+.description {
+  width: 100%;
+  padding: 3.75rem 7.5rem 0;
+  &_container {
+    max-width: 44.5rem;
+    width: 100%;
+    &_head {
+      margin-bottom: 2rem;
+      .title {
+        font-family: Montserrat;
+        font-weight: 700;
+        font-size: 2rem;
+        line-height: 3rem;
+        text-transform: capitalize;
+        color: rgba(28, 53, 84, 1);
+      }
+    }
+    &_content {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 2rem;
+      .text {
+        color: rgba(128, 128, 128, 1);
+        font-family: Montserrat;
+        font-weight: 400;
+        font-size: 1rem;
+        line-height: 1.6rem;
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5); // полупрозрачный фон
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  position: absolute;
+  background-color: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  width: 43.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  left: 10rem;
+  top: 10rem;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  margin-top: 2rem; // отступ вниз, чтобы было место для треугольника
+  &::before {
+    content: "";
+    position: absolute;
+    top: -10px; // выше модалки
+    left: 7%;
+    width: 2rem;
+    height: 2rem;
+    background-color: white;
+    transform: rotate(135deg);
+    z-index: 3;
+  }
+}
+
+.closeBtn {
+  margin-top: 20px;
+  background-color: #d50057;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+  place-self: end;
+}

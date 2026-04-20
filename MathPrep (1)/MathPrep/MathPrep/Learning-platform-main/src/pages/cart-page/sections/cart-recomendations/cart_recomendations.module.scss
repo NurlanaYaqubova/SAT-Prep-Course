@@ -1,0 +1,16 @@
+.recomendations {
+  &_text {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 1.25rem;
+    line-height: 1.7rem;
+    color: rgba(42, 43, 63, 1);
+    margin-bottom: 1.5rem;
+  }
+  &_container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 1rem;
+  }
+}

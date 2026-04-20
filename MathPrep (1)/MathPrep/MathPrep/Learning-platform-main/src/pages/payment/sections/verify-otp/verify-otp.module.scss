@@ -1,0 +1,82 @@
+.verify {
+  width: 32.5rem;
+  height: min-content;
+  margin: auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  &_title {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 1.5rem;
+    line-height: 1.6rem;
+    color: rgba(10, 13, 19, 1);
+    margin-bottom: 1rem;
+  }
+  &_text {
+    width: 24rem;
+    margin: 2rem auto 0;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 148%;
+    color: rgba(10, 13, 19, 1);
+  }
+  .pin-entry {
+    margin-top: 1.5rem;
+    margin-bottom: 3rem;
+    &_label {
+      font-size: 1rem;
+      margin-bottom: 1rem;
+      font-family: Montserrat;
+      font-weight: 400;
+      font-size: 1.1rem;
+      line-height: 1.25rem;
+      color: #000;
+      margin-bottom: 1.5rem;
+    }
+
+    &_inputs {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      input {
+        width: 50px;
+        height: 50px;
+        text-align: center;
+        font-size: 1.5rem;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+
+        &:focus {
+          border-color: #33cc15;
+          outline: none;
+        }
+      }
+    }
+  }
+  button {
+    width: 100%;
+    border-radius: 4px;
+    border: none;
+    padding-top: 1.25rem;
+    padding-right: 12rem;
+    padding-bottom: 1.25rem;
+    padding-left: 12rem;
+    font-size: 1rem;
+    background: rgba(247, 37, 133, 1);
+    color: white;
+    font-family: Montserrat;
+    cursor: pointer;
+    margin-bottom: 1.5rem;
+  }
+  span {
+    color: rgba(172, 172, 172, 1);
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 0.85rem;
+    line-height: 1.27rem;
+    text-align: center;
+  }
+}

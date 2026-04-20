@@ -1,0 +1,80 @@
+.header {
+  user-select: none;
+  max-width: 1440px;
+  width: 100%;
+  height: 7rem;
+  padding: 2rem 6.6rem;
+  margin: 0 auto;
+  &_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    &_logo {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      font-size: 1.6rem;
+      font-weight: 700;
+      font-family: "Lexend", sans-serif;
+      color: rgba(13, 20, 28, 1);
+    }
+    &_nav {
+      width: 28.1rem;
+      display: flex;
+      gap: 1.5rem;
+
+      a {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+        font-size: 1rem;
+        color: #1c3554;
+        cursor: pointer;
+        user-select: none;
+      }
+      a::after {
+        content: "";
+        display: block;
+        margin: auto;
+        height: 2px;
+        width: 0;
+        top: 5px;
+        background: transparent;
+        transition: all 0.3s;
+      }
+      a:hover::after {
+        width: 100%;
+        background: #1c3554;
+      }
+    }
+    &_buttons {
+      display: flex;
+      justify-content: end;
+      align-items: center;
+      gap: 1rem;
+      .cart-box {
+        position: relative;
+        margin-right: 1rem;
+        &_icon {
+          font-size: 1.3rem;
+          color: rgba(42, 43, 63, 1);
+        }
+        &_count {
+          position: absolute;
+          background-color: rgba(94, 50, 139, 1);
+          color: white;
+          border-radius: 50%;
+          width: 1.5rem;
+          height: 1.5rem;
+          font-family: Montserrat;
+          font-weight: 700;
+          font-size: 0.80rem;
+          line-height: 0.85rem;
+          text-align: center;
+          padding: 0.4rem;
+          top: -0.5rem;
+          right: -1rem;
+        }
+      }
+    }
+  }
+}

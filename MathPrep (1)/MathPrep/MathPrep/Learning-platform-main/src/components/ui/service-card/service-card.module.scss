@@ -1,0 +1,109 @@
+.service_card {
+  width: 100%;
+  border-radius: 1rem;
+  border: 1px solid rgba(204, 204, 204, 1);
+  box-shadow: 0 2px 20px rgba(53, 53, 53, 0.13);
+  padding: 1.25rem 1rem;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  &_header {
+    overflow: hidden;
+    text-align: center;
+    max-width: 21.5rem;
+    height: 16.25rem;
+    position: relative;
+    border-radius: 1.5rem;
+    background: radial-gradient(
+      333.31% 107.89% at 50% 17.18%,
+      #ffde14 0%,
+      #c453ff 100%
+    );
+    box-shadow: 4px 4px 0px 0px rgba(200, 161, 160, 1);
+
+    &_label {
+      position: absolute;
+      top: 1rem;
+      left: 1rem;
+      background-color: white;
+      padding: 0.37rem 0.6rem;
+      border-radius: 0.75rem;
+      font-size: 1rem;
+      line-height: 1.25rem;
+      font-weight: 500;
+      z-index: 2;
+      font-family: Public Sans, sans-serif;
+      color: rgba(27, 29, 31, 1) s;
+    }
+
+    &_img {
+      max-width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: 2s ease;
+      &:hover {
+        transform: scale(1.1);
+      }
+    }
+  }
+
+  &_body {
+    margin-top: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1.5px solid rgba(128, 128, 128, 0.185);
+    &_title {
+      font-family: Montserrat;
+      font-weight: 600;
+      font-size: 1.25rem;
+      line-height: 140%;
+      letter-spacing: 0%;
+      color: rgba(27, 29, 31, 1);
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      margin: 0.5rem 0;
+      font-family: Montserrat;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 140%;
+      letter-spacing: 0%;
+      vertical-align: bottom;
+      color: rgba(82, 86, 92, 1);
+
+      .text-duration {
+        color: #1a5eb3cb;
+        font-weight: 700;
+      }
+      .text-time {
+        color: rgba(33, 170, 15, 0.774);
+        font-weight: 670;
+      }
+      .text-days {
+        color: rgba(172, 20, 20, 0.767);
+        font-weight: 700;
+      }
+    }
+  }
+
+  &_footer {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    &_txt {
+      font-family: Montserrat;
+      font-weight: 600;
+      font-size: 1rem;
+      line-height: 2rem;
+      color: rgba(27, 29, 31, 1);
+      b {
+        font-weight: 600;
+        font-size: 1.25rem;
+      }
+    }
+  }
+}

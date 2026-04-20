@@ -1,0 +1,89 @@
+.review {
+
+  margin-top: 2rem;
+  &_top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    &_searchbar {
+      border: 1px solid rgba(235, 235, 239, 1);
+      width: 32.5rem;
+      height: 3rem;
+      border-radius: 12px;
+      justify-content: space-between;
+      opacity: 1;
+      padding: 0 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      input {
+        border: none;
+        outline: none;
+        width: 90%;
+        font-family: Montserrat;
+        font-weight: 500;
+        font-size: 1rem;
+        line-height: 0.26rem;
+        letter-spacing: -0.7%;
+      }
+      .search-icon {
+        color: rgba(82, 82, 85, 1);
+        font-size: 1rem;
+      }
+    }
+   
+  }
+  &_list {
+    margin-top: 2rem;
+    &_item {
+      margin-bottom: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      .item-left {
+        .title {
+          font-family: Montserrat;
+          font-weight: 500;
+          font-size: 1rem;
+          line-height: 0.26rem;
+          letter-spacing: -0.7%;
+          margin-bottom: 1rem;
+        }
+        .text {
+          font-family: Montserrat;
+          font-weight: 400;
+          font-size: 0.85rem;
+          line-height: 160%;
+          margin-top: 0.5rem;
+        }
+      }
+      .item-right {
+        span {
+          font-family: Montserrat;
+          font-weight: 500;
+          font-style: Medium;
+          font-size: 14px;
+          leading-trim: NONE;
+          line-height: 20px;
+          letter-spacing: -0.6%;
+          color: rgba(156, 156, 164, 1);
+        }
+      }
+    }
+  }
+  &_more {
+    cursor: pointer;
+    width: 100%;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1.6rem;
+    letter-spacing: 0.7px;
+    padding: 0.5rem;
+    border: none;
+    color: white;
+    border-radius: 0.75rem;
+    background-color: rgba(247, 37, 133, 1);
+  }
+}

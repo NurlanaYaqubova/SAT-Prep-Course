@@ -1,0 +1,65 @@
+.chart-box {
+  text-align: center;
+  background-color: transparent;
+  &_chart {
+    margin-top: -50px;
+
+    h2 {
+      font-family: Montserrat;
+      font-weight: 600;
+      font-style: SemiBold;
+      font-size: 36px;
+      line-height: 40px;
+      letter-spacing: Letter Spacing;
+      text-align: center;
+    }
+    p {
+      font-family: Montserrat;
+      font-weight: 500;
+      font-style: Medium;
+      font-size: 0.85rem;
+      line-height: 20px;
+      letter-spacing: Letter Spacing;
+      text-align: center;
+    }
+    .prompts {
+      margin-top: 1rem;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 1rem;
+      .total {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-family: Montserrat;
+        font-weight: 500;
+        font-style: Medium;
+        font-size: 16px;
+        leading-trim: NONE;
+        line-height: 20px;
+        letter-spacing: Letter Spacing;
+        span {
+          font-size: 2rem;
+        }
+      }
+      .correct {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-family: Montserrat;
+        font-weight: 500;
+        font-style: Medium;
+        font-size: 16px;
+        leading-trim: NONE;
+        line-height: 20px;
+        letter-spacing: Letter Spacing;
+        span {
+          font-size: 2rem;
+          color: rgba(233, 148, 186, 1);
+        }
+      }
+    }
+  }
+}

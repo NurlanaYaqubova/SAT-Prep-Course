@@ -1,0 +1,200 @@
+.popover_wrapper {
+  position: relative;
+  text-align: center;
+  user-select: none;
+}
+
+.popover_toggle {
+  user-select: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  border-radius: 5px;
+  padding: 0.5rem 0.75rem;
+  gap: 8px;
+  color: rgba(255, 255, 255, 1);
+  background-color: rgba(68, 27, 100, 1);
+  font-family: Montserrat;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 1rem;
+  line-height: 100%;
+  border: none;
+  .icon {
+    font-size: 1.5rem;
+  }
+}
+
+.popover_box {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  user-select: none;
+  top: -2rem;
+  z-index: -2;
+
+  box-shadow: 0px 14px 42px 0px rgba(8, 15, 52, 0.06);
+}
+
+.popover_arrow {
+  position: absolute;
+  bottom: -2rem;
+  left: 53%;
+  transform: translateX(-50%) rotate(45deg);
+  width: 4rem;
+  height: 8rem;
+  background: rgb(255, 255, 255);
+  z-index: -1;
+  box-shadow: 0px 14px 42px 0px rgba(8, 15, 52, 0.06);
+}
+
+.popover_content {
+  background: white;
+  border-radius: 8px;
+  width: 37.5rem;
+  z-index: 0;
+
+  .header__top {
+    padding: 0 2rem;
+    width: 100%;
+    height: 3rem;
+    display: flex;
+    gap: 0.5rem;
+    justify-content: start;
+    align-items: center;
+    background-color: #441b64;
+    p {
+      color: rgba(255, 255, 255, 1);
+      font-family: Montserrat;
+      font-weight: 600;
+      font-size: 1.2rem;
+      line-height: 1.25rem;
+    }
+    span {
+      color: rgba(247, 37, 133, 1);
+      font-size: 1.5rem;
+      font-weight: 900;
+    }
+  }
+  .header__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 3rem;
+    width: 100%;
+    background-color: rgba(245, 230, 254, 1);
+    padding: 0 2.5rem;
+    p {
+      display: flex;
+      gap: 0.3rem;
+      font-family: Montserrat;
+      font-weight: 700;
+      font-size: 1rem;
+      line-height: 100%;
+      color: rgba(68, 27, 100, 1);
+      cursor: pointer;
+      .icon__flag {
+        color: rgba(247, 37, 133, 1);
+      }
+    }
+  }
+  .questions__grid {
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 1rem;
+    &_item {
+      position: relative;
+      background-color: rgba(245, 230, 254, 1);
+      width: 2rem;
+      height: 2rem;
+      place-content: center;
+      text-align: center;
+      border-radius: 2px;
+      border: 1px dashed rgba(94, 50, 139, 1);
+      transition: 0.2s ease-in;
+      .icon {
+        position: absolute;
+        top: -0.5rem;
+        right: -0.5rem;
+        background-color: white;
+        border-radius: 3px;
+      }
+      .icon__flag {
+        position: absolute;
+        top: -0.5rem;
+        right: -0.5rem;
+        background-color: rgb(255, 255, 255);
+        border-radius: 3px;
+        color: rgba(247, 37, 133, 1);
+      }
+
+      p {
+        margin: 0 auto;
+        font-family: Montserrat;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 1rem;
+        line-height: 1.25rem;
+        transition: 0.2s ease-in;
+        width: min-content;
+        min-width: 0.3rem;
+        height: 1.1rem;
+      }
+    }
+    &_item__selected {
+      background-color: rgba(94, 50, 139, 1);
+      width: 2rem;
+      height: 2rem;
+      border-radius: 2px;
+      border: 1px dashed rgba(94, 50, 139, 1);
+      p {
+        margin: 0 auto;
+        font-family: Montserrat;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 1rem;
+        line-height: 1.25rem;
+        color: white;
+        border-bottom: 1px solid white;
+      }
+    }
+    &_item__unanswered {
+      background-color: rgba(242, 96, 88, 1);
+      width: 2rem;
+      height: 2rem;
+      place-content: center;
+      text-align: center;
+      border-radius: 2px;
+      border: 1px dashed rgba(242, 96, 88, 1);
+      p {
+        margin: 0 auto;
+        font-family: Montserrat;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 1rem;
+        line-height: 1.25rem;
+        color: white;
+      }
+    }
+  }
+  .question__page__btn {
+    margin: 1.5rem 0;
+    text-align: center;
+    width: 100%;
+    button {
+      width: 202;
+      height: 46;
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      border: 1px solid rgba(68, 27, 100, 1);
+      font-family: Montserrat;
+      font-weight: 700;
+      font-size: 1rem;
+      line-height: 100%;
+      color: rgba(68, 27, 100, 1);
+      cursor: pointer;
+    }
+  }
+}

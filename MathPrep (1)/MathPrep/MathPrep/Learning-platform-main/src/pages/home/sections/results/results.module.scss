@@ -1,0 +1,52 @@
+.results {
+  border-radius: 3.3rem;
+  padding: 5rem 0 2rem 0;
+  background-color: rgba(245, 255, 224, 1);
+  position: relative;
+  &_container {
+    &_head {
+      margin-bottom: 4rem;
+      text-align: center;
+
+      .title {
+        font-size: 2.5rem;
+        font-weight: 600;
+        line-height: 100%;
+        font-family: Montserrat;
+        color: rgba(0, 0, 0, 1);
+      }
+    }
+    .custom-swiper {
+      position: relative;
+
+      .slide {
+        height: 34rem;
+      }
+    }
+  }
+  .stars {
+    position: absolute;
+    top: 4rem;
+    left: 15%;
+  }
+  .cup {
+    position: absolute;
+    right: 15%;
+    top: 1rem;
+  }
+  .line {
+    position: absolute;
+    right: 50%;
+    top: -3rem;
+  }
+  &_navigation {
+    display: flex;
+    place-self: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.5rem 0.2rem 0.5rem;
+    border-radius: 2.37rem;
+    background-color: rgba(255, 255, 255, 1);
+    width: min-content;
+    cursor: pointer;
+  }
+}

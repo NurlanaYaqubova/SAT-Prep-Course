@@ -1,0 +1,41 @@
+.footer {
+  background-color: rgba(245, 230, 254, 1);
+  padding: 0.7rem 3.5rem;
+  width: 100%;
+
+  &_container {
+    padding: 0 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    p {
+      font-family: Montserrat;
+      font-weight: 700;
+      font-style: Bold;
+      font-size: 18px;
+      line-height: 20px;
+      letter-spacing: 0px;
+      vertical-align: middle;
+      color: rgba(68, 27, 100, 1);
+    }
+    &_right {
+      display: flex;
+      gap: 0.5rem;
+      .footer-right-btn {
+        width: 5rem;
+        padding: 0.5rem 0.5rem;
+        border-radius: 12.5rem;
+        background-color: rgba(247, 37, 133, 1);
+        font-family: Montserrat;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 14px;
+        line-height: 20px;
+        letter-spacing: 0%;
+        text-align: center;
+        vertical-align: middle;
+        color: rgba(255, 255, 255, 1);
+      }
+    }
+  }
+}

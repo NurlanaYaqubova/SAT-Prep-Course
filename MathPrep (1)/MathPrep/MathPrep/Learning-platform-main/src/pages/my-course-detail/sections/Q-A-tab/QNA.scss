@@ -1,0 +1,226 @@
+.qna {
+  margin-top: 1rem;
+  padding: 1rem;
+  &_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    &_titles {
+      margin-bottom: 1rem;
+      .title {
+        font-family: Montserrat;
+        font-weight: 700;
+        font-size: 2rem;
+        line-height: 2.5rem;
+        color: rgba(15, 20, 23, 1);
+        margin-bottom: 0.5rem;
+      }
+      .subtitle {
+        font-family: Montserrat;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 0.85rem;
+        line-height: 1.26rem;
+        color: rgba(92, 115, 138, 1);
+      }
+    }
+    button {
+      border-radius: 0.5rem;
+      opacity: 1;
+      padding: 0.5rem 1rem;
+      background-color: rgba(247, 37, 133, 1);
+      color: white;
+      border: none;
+      font-family: Montserrat;
+      font-weight: 700;
+      font-size: 0.85rem;
+      line-height: 1.25rem;
+      cursor: pointer;
+    }
+  }
+  &_controls {
+    display: flex;
+    justify-content: space-between;
+    &_left {
+      &_searchbox {
+        width: 520px;
+        height: 52px;
+        justify-content: space-between;
+        border-radius: 0.75rem;
+        padding: 0.75rem 1rem;
+        border: 1px solid rgba(235, 235, 239, 1);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        input {
+          border: none;
+          outline: none;
+          font-family: Montserrat;
+          font-weight: 400;
+          font-size: 1rem;
+          line-height: 1.5rem;
+          color: rgba(92, 115, 138, 1);
+          width: 90%;
+        }
+        .search-icon {
+          color: rgba(82, 82, 85, 1);
+        }
+      }
+      &_buttons {
+        margin-top: 1rem;
+        button {
+          border-radius: 12px;
+          padding: 0.5rem 1rem;
+          font-family: Inter;
+          font-weight: 500;
+          font-size: 0.85rem;
+          line-height: 1.26rem;
+          border: none;
+          cursor: pointer;
+          margin-right: 1rem;
+          color: rgba(15, 20, 23, 1);
+          background-color: rgba(235, 237, 242, 1);
+        }
+      }
+    }
+  }
+  &_list {
+    margin-top: 2rem;
+    &_item {
+      display: flex;
+      gap: 1rem;
+      padding: 0.75rem 1rem;
+      margin-bottom: 0.5rem;
+      &_icon-box {
+        width: 3rem;
+        height: 3rem;
+        margin-top: 0.3rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 0.5rem;
+        background-color: rgba(235, 237, 242, 1);
+        .icon {
+          font-size: 1.5rem;
+        }
+      }
+      &_content {
+        .question {
+          font-family: Inter;
+          font-weight: 500;
+          font-size: 1rem;
+          line-height: 1.5rem;
+          color: rgba(15, 20, 23, 1);
+        }
+        .meta {
+          font-family: Inter;
+          font-weight: 400;
+          font-size: 0.85rem;
+          line-height: 1.26rem;
+          color: rgba(92, 115, 138, 1);
+        }
+        .answer {
+          font-family: Inter;
+          font-weight: 400;
+          font-size: 0.85rem;
+          line-height: 1.26rem;
+          color: rgba(92, 115, 138, 1);
+        }
+      }
+    }
+  }
+  &_footer {
+    width: 100%;
+    margin-top: 1rem;
+    &_more {
+      width: 100%;
+      min-height: 3rem;
+      padding: 0.5rem 0.85rem;
+      font-family: Montserrat;
+      font-weight: 500;
+      font-size: 1rem;
+      line-height: 1.26rem;
+      letter-spacing: -0.7%;
+      border: none;
+      border-radius: 0.75rem;
+      color: rgba(255, 255, 255, 1);
+      background-color: rgba(247, 37, 133, 1);
+    }
+    &_askform {
+      margin-top: 1.5em;
+
+      &_title {
+        font-family: Montserrat;
+        font-weight: 700;
+        font-size: 1.7rem;
+        line-height: 2.2rem;
+      }
+      &_questionlabels {
+        margin-top: 2rem;
+        display: flex;
+        flex-direction: column;
+        .question-title-lable {
+          display: flex;
+          flex-direction: column;
+          font-family: Montserrat;
+          font-weight: 500;
+          font-size: 1rem;
+          line-height: 1.5rem;
+          color: rgba(15, 20, 23, 1);
+          margin-bottom: 1rem;
+          input {
+            margin-top: 0.5rem;
+            border: 1px solid rgba(212, 219, 227, 1);
+            padding: 1rem;
+            border-radius: 0.75rem;
+            outline: none;
+            color: rgba(92, 115, 138, 1);
+            font-family: Montserrat;
+            font-weight: 400;
+            font-size: 1rem;
+            line-height: 1.5rem;
+          }
+        }
+        .question-description-lable {
+          display: flex;
+          flex-direction: column;
+          font-family: Montserrat;
+          font-weight: 500;
+          font-size: 1rem;
+          line-height: 1.5rem;
+          color: rgba(15, 20, 23, 1);
+          margin-bottom: 1rem;
+          textarea {
+            margin-top: 0.5rem;
+            border: 1px solid rgba(212, 219, 227, 1);
+            padding: 1rem;
+            border-radius: 0.75rem;
+            outline: none;
+            color: rgba(92, 115, 138, 1);
+            font-family: Montserrat;
+            font-weight: 400;
+            font-size: 1rem;
+            line-height: 1.5rem;
+            height: 9rem;
+          }
+        }
+      }
+      &_question-submit {
+        width: 100%;
+        text-align: end;
+        button {
+          background-color: rgba(247, 37, 133, 1);
+          color: white;
+          border: none;
+          padding: 0.5rem 1rem;
+          border-radius: 0.5rem;
+          font-family: Montserrat;
+          font-weight: 700;
+          font-size: 0.85rem;
+          line-height: 1.26rem;
+          cursor: pointer;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,343 @@
+.form {
+  padding: 3rem 6.6rem;
+  background-color: white;
+  width: 50%;
+  &_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    &_left {
+      h2 {
+        font-family: Montserrat;
+        font-weight: 600;
+        font-size: 1.5rem;
+        line-height: 1.5rem;
+        color: rgba(10, 13, 19, 1);
+        margin-bottom: 0.5rem;
+      }
+      span {
+        font-family: Montserrat;
+        font-weight: 500;
+        font-size: 0.85rem;
+        line-height: 1rem;
+        color: rgba(10, 13, 19, 1);
+      }
+    }
+    &_right {
+      span {
+        padding: 0.5rem 1.5rem;
+        background-color: rgba(235, 255, 238, 1);
+        font-family: Montserrat;
+        font-weight: 600;
+        font-size: 1rem;
+        line-height: 1.25rem;
+        text-align: center;
+        color: rgba(0, 153, 81, 1);
+        border-radius: 4px;
+      }
+    }
+  }
+  &_billing {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+    h3 {
+      font-family: Montserrat;
+      font-weight: 600;
+      font-size: 1.25rem;
+      line-height: 1.5rem;
+      color: rgba(10, 13, 19, 1);
+      height: 3rem;
+      border-bottom: 1px solid rgb(196, 195, 195);
+    }
+    label {
+      display: flex;
+      flex-direction: column;
+      font-family: Montserrat;
+      font-weight: 600;
+      font-size: 1rem;
+      line-height: 1.25;
+
+      input {
+        outline: none;
+        border: none;
+        height: 2rem;
+        border-bottom: 1px solid rgba(143, 146, 161, 0.1);
+        font-family: Montserrat;
+        font-weight: 500;
+        font-size: 0.85rem;
+        color: rgb(172, 175, 192);
+        line-height: 1.5rem;
+      }
+    }
+  }
+
+  &_method {
+    margin-bottom: 1.5rem;
+    h3 {
+      font-family: Montserrat;
+      font-weight: 600;
+      font-size: 1.25rem;
+      line-height: 1.5rem;
+      color: rgba(10, 13, 19, 1);
+      height: 3rem;
+      border-bottom: 1px solid rgb(196, 195, 195);
+      margin-bottom: 1.5rem;
+    }
+    p {
+      font-family: Montserrat;
+      font-weight: 600;
+      font-size: 1rem;
+      line-height: 0.75rem;
+      color: rgba(10, 13, 19, 1);
+    }
+    &_cards {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin: 1rem 0 2rem;
+
+      .unselected {
+        user-select: none;
+        height: 2rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-family: Montserrat;
+        font-weight: 500;
+        font-size: 1rem;
+        line-height: 1.26rem;
+        cursor: pointer;
+        transition: 0.2s;
+      }
+      .selected {
+        user-select: none;
+        height: 2rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-family: Montserrat;
+        font-weight: 500;
+        font-size: 1rem;
+        line-height: 1.26rem;
+        cursor: pointer;
+        color: rgb(22, 16, 56);
+        transition: 0.3s;
+      }
+
+      input[type="radio"] {
+        appearance: none;
+        -webkit-appearance: none;
+        background-color: #fff;
+        margin: 0;
+        font: inherit;
+        color: currentColor;
+        width: 18px;
+        height: 18px;
+        border: 2px solid #999;
+        border-radius: 50%;
+        display: inline-grid;
+        place-content: center;
+        cursor: pointer;
+        transition: border-color 0.2s;
+      }
+
+      input[type="radio"]::before {
+        content: "";
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        transform: scale(0);
+        transition: 120ms transform ease-in-out;
+        background-color: rgb(70, 182, 70);
+      }
+
+      input[type="radio"]:checked {
+        border-color: rgb(90, 170, 90);
+      }
+
+      input[type="radio"]:checked::before {
+        transform: scale(1);
+      }
+    }
+    .new-card-labels {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1rem;
+      p {
+        font-family: Montserrat;
+        font-weight: 600;
+        font-size: 1rem;
+        line-height: 100%;
+        color: rgba(51, 51, 51, 1);
+        cursor: pointer;
+      }
+      span {
+        font-family: Montserrat;
+        font-weight: 500;
+        font-size: 0.85rem;
+        line-height: 100%;
+        border-radius: 5px;
+        padding: 0.3rem;
+        color: rgba(247, 37, 133, 1);
+        cursor: pointer;
+        border: 1px solid rgba(247, 37, 133, 1);
+      }
+    }
+    &_saved-card {
+      margin-bottom: 2rem;
+
+      .saved-card-labels {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 1rem;
+        p {
+          font-family: Montserrat;
+          font-weight: 600;
+          font-size: 1rem;
+          line-height: 100%;
+          color: rgba(51, 51, 51, 1);
+          cursor: pointer;
+        }
+        span {
+          font-family: Montserrat;
+          font-weight: 500;
+          font-size: 0.85rem;
+          line-height: 100%;
+          padding: 0.3rem;
+          color: rgba(247, 37, 133, 1);
+          cursor: pointer;
+          border: 1px solid rgba(247, 37, 133, 1);
+          border-radius: 5px;
+        }
+      }
+      .selected-card {
+        padding: 0 0.75rem;
+        border-radius: 6px;
+        border: 1px solid rgba(94, 50, 139, 1);
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-family: Montserrat;
+        font-size: 0.85rem;
+        padding: 0.3rem;
+      }
+      .saved-card-info {
+        padding: 0 0.75rem;
+        border-radius: 6px;
+        border: 1px solid rgba(94, 50, 139, 1);
+        width: 100%;
+
+        cursor: pointer;
+        button {
+          width: 100%;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          border: none;
+          font-family: Montserrat;
+          font-weight: 600;
+          font-size: 0.85rem;
+          line-height: 100%;
+          color: rgba(51, 51, 51, 1);
+          padding: 0.5rem 0 0 0.75rem;
+          background-color: transparent;
+          cursor: pointer;
+          .arrowicon {
+            font-size: 1rem;
+            transition: 0.2s;
+            &-active {
+              transform: rotate(180deg);
+            }
+          }
+        }
+
+        .cards {
+          transition: 0.2s ease-in-out;
+          overflow-y: scroll;
+          &::-webkit-scrollbar {
+            display: none;
+          }
+          margin-top: 0.5rem;
+          height: 0;
+          &--active {
+            height: 9.5rem;
+            margin-top: 1rem;
+          }
+        }
+      }
+    }
+    &_details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-areas:
+        "number number"
+        "expiry cvv";
+      gap: 1rem;
+      margin-bottom: 1rem;
+      label {
+        display: flex;
+        flex-direction: column;
+        font-family: Montserrat;
+        font-weight: 500;
+        font-size: 1rem;
+        line-height: 1.5rem;
+      }
+      label[for="number"] {
+        grid-area: number;
+      }
+      label[for="expiry"] {
+        grid-area: expiry;
+      }
+      label[for="cvv"] {
+        grid-area: cvv;
+      }
+      input {
+        padding: 0.6rem;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 1rem;
+        margin-top: 0.25rem;
+        color: rgba(172, 172, 172, 1);
+        outline: none;
+      }
+    }
+    label {
+      font-family: Montserrat;
+      font-weight: 400;
+      font-size: 0.85rem;
+      line-height: 1.25rem;
+      color: rgba(172, 172, 172, 1);
+      input {
+        margin-right: 0.3rem;
+      }
+    }
+  }
+  &_pay-button {
+    background: rgba(247, 37, 133, 1);
+    color: white;
+    padding: 1.25rem 0;
+    width: 100%;
+    border-radius: 4px;
+    border: none;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 0.75rem;
+    color: rgba(243, 243, 243, 1);
+    margin-bottom: 1.5rem;
+    cursor: pointer;
+  }
+  &_disclaimer {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 0.85rem;
+    line-height: 1.26rem;
+    color: rgba(172, 172, 172, 1);
+  }
+}

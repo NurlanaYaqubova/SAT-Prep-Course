@@ -1,0 +1,236 @@
+.course-hero {
+  width: 100%;
+  padding: 3.75rem 6.6rem;
+  background-color: rgba(245, 245, 245, 1);
+  background-repeat: no-repeat;
+  background-size: cover;
+  &_container {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    &_left {
+      width: 100%;
+      max-width: 41rem;
+      .path {
+        font-family: Montserrat, sans-serif;
+        font-size: 1rem;
+        line-height: 2rem;
+        &_homelink {
+          color: rgba(89, 92, 115, 1);
+        }
+        &_linkcourses {
+          color: rgba(89, 92, 115, 1);
+        }
+
+        &_dark {
+          color: rgba(27, 29, 31, 1);
+        }
+        cursor: pointer;
+        display: flex;
+        gap: 0.8rem;
+        margin-bottom: 2rem;
+      }
+      .title {
+        font-family: Montserrat, sans-serif;
+        font-weight: 700;
+        font-size: 3rem;
+        line-height: 4rem;
+        color: rgba(27, 29, 31, 1);
+      }
+      .rating {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1rem;
+        &_score {
+          font-family: Montserrat, sans-serif;
+          font-size: 1.5rem;
+          line-height: 2rem;
+          font-weight: 500rem;
+          color: rgba(27, 29, 31, 1);
+        }
+        &_reviews {
+          font-family: Montserrat, sans-serif;
+          font-weight: 400;
+          font-size: 0.8rem;
+          line-height: 1.5rem;
+          color: rgba(89, 92, 115, 1);
+        }
+        &_students {
+          font-family: Montserrat, sans-serif;
+          font-weight: 400;
+          font-size: 0.8rem;
+          line-height: 1.5rem;
+          color: rgba(89, 92, 115, 1);
+        }
+      }
+      .author {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-top: 1.5rem;
+        &_avatar {
+          width: 3rem;
+          height: 3rem;
+          background-color: rgba(27, 29, 31, 1);
+          border-radius: 50%;
+        }
+        &_name {
+          width: 100%;
+          font-family: Montserrat, sans-serif;
+          font-weight: 500;
+          font-size: 1.5rem;
+          line-height: 2rem;
+          letter-spacing: 0%;
+          color: rgba(27, 29, 31, 1);
+        }
+      }
+    }
+    &_right {
+      max-width: 25.5rem;
+      background-color: rgba(255, 255, 255, 1);
+      position: absolute;
+      right: 0;
+      z-index: 1;
+      border-radius: 0.5rem;
+
+      .video {
+        img {
+          width: 100%;
+          object-fit: cover;
+        }
+      }
+      .content {
+        padding: 0 1.5rem 2rem;
+        width: 100%;
+        box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px,
+          rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+        border-radius: 0.5rem;
+        &_price {
+          padding: 0.3rem;
+          display: flex;
+          gap: 1rem;
+          align-items: center;
+          height: 5rem;
+          width: 100%;
+          border-bottom: 1px solid rgba(28, 53, 84, 0.922);
+          margin-bottom: 1.5rem;
+          &_now {
+            font-family: Montserrat, sans-serif;
+            font-weight: 700;
+            font-size: 2rem;
+            line-height: 3rem;
+            text-transform: capitalize;
+            color: rgba(28, 53, 84, 1);
+          }
+          &_old {
+            font-family: Montserrat;
+            font-weight: 400;
+            font-size: 1.5rem;
+            line-height: 2rem;
+            text-decoration: line-through;
+            color: rgb(177, 177, 177);
+          }
+        }
+        &_features {
+          padding: 0.3rem;
+          &_discount {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2.5rem;
+            p {
+              font-family: Montserrat;
+              font-weight: 500;
+              font-size: 1.5rem;
+              line-height: 2rem;
+              color: rgba(28, 53, 84, 1);
+            }
+            button {
+              width: 6.8rem;
+              height: 3.5rem;
+              font-size: 1rem;
+              font-weight: 700;
+              font-family: Montserrat, sans-serif;
+              background-color: rgba(239, 35, 60, 1);
+              color: white;
+              line-height: 0.5rem;
+              border-radius: 0.5rem;
+              border: none;
+              cursor: pointer;
+              &:hover {
+                transform: scale(0.98);
+              }
+            }
+          }
+          &_list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            margin-bottom: 2.5rem;
+            gap: 2rem;
+
+            li {
+              display: flex;
+              align-items: center;
+              gap: 1rem;
+              img {
+                width: 1.5rem;
+                height: 1.5rem;
+                background-color: rgb(36, 145, 212);
+                border-radius: 50%;
+              }
+              font-family: Montserrat, sans-serif;
+              font-weight: 500;
+              font-size: 1rem;
+              line-height: 1.5rem;
+              text-transform: capitalize;
+              color: rgba(28, 53, 84, 1);
+            }
+          }
+        }
+        &_buttons {
+          padding: 0.3rem;
+          display: flex;
+          flex-direction: column;
+          gap: 1.5rem;
+          &_add {
+            width: 100%;
+            border-radius: 0.5rem;
+            padding: 1.5rem 2.5rem;
+            background-color: rgba(247, 37, 133, 1);
+            color: white;
+            border: none;
+            font-family: Montserrat, sans-serif;
+            font-weight: 500;
+            font-size: 1rem;
+            line-height: 1.5rem;
+            text-transform: capitalize;
+            cursor: pointer;
+            transition: 0.2s;
+            &:hover {
+              transform: scale(0.98);
+            }
+          }
+          &_buy {
+            width: 100%;
+            border-radius: 0.5rem;
+            padding: 1.5rem 2.5rem;
+            background-color: rgb(255, 255, 255);
+            color: rgba(247, 37, 133, 1);
+            border: 1px solid rgba(247, 37, 133, 1);
+            font-family: Montserrat, sans-serif;
+            font-weight: 500;
+            font-size: 1rem;
+            line-height: 1.5rem;
+            text-transform: capitalize;
+            cursor: pointer;
+            transition: 0.2s;
+            &:hover {
+              transform: scale(0.98);
+            }
+          }
+        }
+      }
+    }
+  }
+}

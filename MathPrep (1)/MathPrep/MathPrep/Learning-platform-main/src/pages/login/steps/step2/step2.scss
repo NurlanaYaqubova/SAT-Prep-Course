@@ -1,0 +1,146 @@
+.step2 {
+  h2 {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 1.6rem;
+    line-height: 32px;
+    letter-spacing: 0px;
+    color: #0d141c;
+    position: absolute;
+    top: -4rem;
+    left: 50%;
+    transform: translate(-50%);
+    text-align: center;
+    img {
+      width: 1.3rem;
+      height: 1.3rem;
+    }
+  }
+  width: 38.25rem;
+  background-color: rgba(255, 255, 255, 1);
+  padding: 1.5rem;
+  border-radius: 1rem;
+  position: relative;
+  top: 5rem;
+  left: 50%;
+  transform: translate(-50%);
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  &_title {
+    text-align: center;
+    font-family: Montserrat, sans-serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+    line-height: 100%;
+    color: rgba(23, 23, 23, 1);
+    margin-bottom: 0.7rem;
+  }
+  &_switch {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 100%;
+    text-align: center;
+    color:rgba(17, 34, 17, 1);
+  }
+  &_form {
+    display: grid;
+    align-content: space-between;
+    &_content {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      label {
+        padding-bottom: 1rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.8rem;
+        border-bottom: 1px solid rgba(143, 146, 161, 0.1);
+        font-family: Montserrat;
+        font-weight: 600;
+        font-size: 0.87rem;
+        line-height: 1.25rem;
+        letter-spacing: 0px;
+        color: rgba(143, 146, 161, 1);
+
+        .inputbox {
+          position: relative;
+          input {
+            border: none;
+            font-family: Montserrat;
+            font-weight: 500;
+            font-size: 0.87rem;
+            outline: none;
+            &::placeholder {
+              font-family: Montserrat;
+              font-size: 0.87rem;
+              line-height: 1.25rem;
+              font-weight: 500;
+              color: rgba(143, 146, 161, 1);
+            }
+          }
+          .icon {
+            position: absolute;
+            top: 0;
+            right: 1rem;
+            font-size: 1.5rem;
+          }
+        }
+      }
+    }
+    &_bottom {
+      margin-top: 1.5rem;
+      span {
+        font-family: Montserrat;
+        font-weight: 500;
+        font-size: 0.85rem;
+        line-height: 100%;
+      }
+      .resend {
+        font-family: Montserrat;
+        margin-left: 0.5rem;
+        font-weight: 600;
+        font-size: 0.85rem;
+        line-height: 100%;
+        cursor: pointer;
+        color: rgba(247, 37, 133, 1);
+        background: transparent;
+        border: none;
+        padding: 0;
+        width: auto;
+      }
+      .resend:disabled {
+        color: rgba(143, 146, 161, 1);
+        cursor: not-allowed;
+      }
+      .status {
+        display: block;
+        margin-top: 0.5rem;
+        font-size: 0.85rem;
+      }
+      .status.success {
+        color: #2e7d32; /* green */
+      }
+      .status.error {
+        color: #d32f2f; /* red */
+      }
+      button.next {
+        margin-top: 2rem;
+        width: 100%;
+        background-color: rgba(247, 37, 133, 1);
+        border: none;
+        color: white;
+        font-family: Montserrat, sans-serif;
+        font-weight: 600;
+        font-size: 0.8rem;
+        line-height: 1.25rem;
+        text-align: center;
+        padding: 0.5rem 0;
+        border-radius: 1rem;
+        cursor: pointer;
+      }
+    }
+  }
+}

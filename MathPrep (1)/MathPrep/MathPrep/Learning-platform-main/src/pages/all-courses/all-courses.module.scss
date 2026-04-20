@@ -1,0 +1,71 @@
+.allcourses {
+  user-select: none;
+  &_content {
+    padding: 2rem 6.6rem;
+    &_controls {
+      border: 0.8px solid rgba(229, 231, 235, 1);
+      border-radius: 0.8rem 0.8rem 0 0;
+      display: flex;
+      align-items: center;
+      height: 4.5rem;
+      width: 100%;
+      &_search {
+        user-select: none;
+        margin-left: 1rem;
+        display: flex;
+        align-items: center;
+        gap: 0.7rem;
+        max-width: 30rem;
+        width: 100%;
+        border-radius: 0.5rem;
+        border: 1px solid rgba(229, 231, 235, 1);
+        background-color: rgba(208, 213, 221, 0.1);
+        padding: 0.5rem;
+        .search-icon {
+          color: rgba(102, 112, 133, 1);
+          font-size: 1.5rem;
+        }
+        input {
+          width: 100%;
+          border: none;
+          outline: none;
+          background-color: transparent;
+          font-family: Montserrat;
+          font-weight: 600;
+          font-size: 0.87rem;
+          color: rgba(52, 64, 84, 1);
+          &::placeholder {
+            font-weight: 500;
+            color: rgb(145, 148, 152);
+          }
+        }
+      }
+      &_toggle {
+        width: 25%;
+        height: 4.2rem;
+        border-right: 1px solid rgba(229, 231, 235, 1);
+        border-radius: 0.5px 0 0 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.5rem;
+        p {
+          font-family: Montserrat, sans-serif;
+          font-weight: 500;
+          font-size: 1rem;
+          line-height: 1.5rem;
+          color: rgba(52, 64, 84, 1);
+          display: flex;
+          align-items: center;
+          gap: 0.5rem;
+          user-select: none;
+        }
+      }
+    }
+    &_body {
+      width: 100%;
+      display: flex;
+      overflow: hidden;
+    }
+  }
+}

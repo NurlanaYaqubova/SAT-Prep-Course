@@ -1,0 +1,11 @@
+.stars {
+  display: flex;
+  gap: 0.2rem;
+  color: rgba(250, 163, 7, 1);
+  .filled {
+    font-size: 1.2rem;
+  }
+  .empty {
+    font-size: 1.2rem;
+  }
+}

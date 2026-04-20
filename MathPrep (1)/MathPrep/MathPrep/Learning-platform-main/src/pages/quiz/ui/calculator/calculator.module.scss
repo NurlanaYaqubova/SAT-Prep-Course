@@ -1,0 +1,78 @@
+.calculator {
+  width: 24rem;
+  position: absolute;
+  bottom: -45rem;
+  left: 5rem;
+  background-color: aliceblue;
+  transition: 0.2s ease-in;
+  box-shadow: 0px 8px 10px 1px rgba(0, 0, 0, 0.14);
+  :global(.dcg-btn-short-blue) {
+    background-color: #6042a6 !important;
+  }
+  :global(.dcg-expressionitem.dcg-selected) {
+    position: absolute;
+    border: 2.5px solid #6042a6 !important; // фиолетовая полоска слева
+    :global(.dcg-tab.dcg-action-drag.dcg-action-icon-touch) {
+      background-color: #6042a6 !important; // 🟣 фиолетовый фон
+
+      span {
+        color: rgb(233, 221, 221);
+      }
+    }
+  }
+
+  :global(.dcg-tab.dcg-action-drag.dcg-action-icon-touch:focus-within) {
+    background-color: #6042a6 !important;
+    span {
+      color: rgb(49, 48, 48);
+    }
+  }
+  &_header {
+    background-color: rgba(0, 0, 0, 1);
+    padding: 0.5rem 1rem;
+    border-radius: 5px 5px 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 8px 10px 1px rgba(0, 0, 0, 0.14);
+
+    p {
+      font-family: Montserrat;
+      font-weight: 700;
+      font-style: Bold;
+      font-size: 16px;
+      line-height: 100%;
+      letter-spacing: 0%;
+      vertical-align: middle;
+      color: rgba(255, 255, 255, 1);
+      button {
+        background-color: rgba(247, 37, 133, 1);
+        border: none;
+        width: 42;
+        height: 32;
+        top: 7px;
+        left: 118px;
+        border-radius: 4px;
+        padding: 0.5rem;
+        margin-left: 0.5rem;
+      }
+    }
+    &_icon {
+      color: white;
+      font-size: 1.5rem;
+      color: rgba(221, 221, 221, 1);
+    }
+  }
+  &_main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    position: absolute;
+    bottom: 0;
+  }
+}
+.calculator__active {
+  left: -35rem;
+  opacity: 0;
+}

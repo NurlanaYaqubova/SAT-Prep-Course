@@ -1,0 +1,50 @@
+.our-service {
+  width: 100%;
+  padding: 3.75rem 7.5rem;
+  &_container {
+    max-width: 75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin: 0 auto;
+    &_head {
+      text-align: center;
+      position: relative;
+      .title {
+        font-family: Montserrat;
+        font-weight: 600;
+        font-size: 2.5rem;
+        color: rgba(0, 0, 0, 1);
+        
+      }
+      .btn {
+        position: absolute;
+        top: 0;
+        right: 0;
+        color: rgba(28, 53, 84, 1);
+        background-color: white;
+        padding: 0.8rem 1.25rem;
+        gap: 10px;
+        border-radius: 0.5rem;
+        border: 1px solid rgba(28, 53, 84, 1);
+        font-family: Montserrat;
+        font-weight: 600;
+        font-size: 1rem;
+        line-height: 24px;
+        cursor: pointer;
+        transition: 0.2s;
+        &:hover {
+          box-shadow: rgba(100, 100, 111, 0.342) 0px 7px 29px 0px;
+          border: 1px solid rgba(255, 255, 255, 0);
+          background-color: #f72585;
+          color: white;
+        }
+      }
+    }
+    &_cards {
+      display: flex;
+      max-width: 75rem;
+      gap: 2rem;
+    }
+  }
+}

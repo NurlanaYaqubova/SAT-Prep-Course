@@ -1,0 +1,101 @@
+.cupon {
+  position: relative;
+  width: 17rem;
+  &_container {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    padding: 1.25rem;
+    height: 20.75rem;
+    background-color: #ede8f3;
+    border-radius: 3px;
+    .title {
+      font-family: Montserrat;
+      font-weight: 700;
+      font-size: 1.25rem;
+      line-height: 1.25rem;
+      color: rgba(89, 92, 115, 1);
+      margin-bottom: 1.5rem;
+    }
+    .price {
+      font-family: Montserrat;
+      font-weight: 700;
+      font-size: 2rem;
+      line-height: 2rem;
+      color: rgba(42, 43, 63, 1);
+      margin-bottom: 1.5rem;
+    }
+    &_promo {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-top: 2rem;
+      input {
+        border: none;
+        border-bottom: 1px solid rgba(0, 0, 0, 1);
+        padding: 0.6rem;
+        color: black;
+        font-family: Montserrat;
+        font-weight: 500;
+        font-size: 1rem;
+        line-height: 1.3rem;
+        outline: none;
+        background-color: transparent;
+      }
+      .apply {
+        padding: 1rem 1.25rem;
+        border-radius: 4px;
+        font-family: Montserrat;
+        font-weight: 600;
+        font-size: 1rem;
+        line-height: 1rem;
+        color: rgba(0, 0, 0, 1);
+        border: 1px solid rgb(207, 207, 207);
+        background-color: white;
+        cursor: pointer;
+      }
+    }
+    &_bottom {
+      margin-top: 1.5rem;
+      .checkout {
+        overflow: hidden;
+        background-color: rgba(247, 37, 133, 1);
+        color: white;
+        padding: 1rem 1.25rem;
+        border-radius: 4px;
+        font-family: Montserrat;
+        font-weight: 600;
+        font-size: 1rem;
+        line-height: 1rem;
+        border: none;
+        width: 100%;
+        cursor: pointer;
+
+        position: relative;
+        &::before {
+          content: "";
+          position: absolute;
+          top: -100%;
+          left: -100%;
+          width: 200%;
+          height: 200%;
+          background: linear-gradient(
+            0deg,
+            transparent,
+            transparent 30%,
+            rgb(252, 108, 252)
+          );
+          transform: rotate(-45deg);
+
+          opacity: 0;
+        }
+        &:hover::before {
+          opacity: 1;
+          transform: rotate(-45deg) translateY(400%);
+          transition: all 0.5s linear ;
+         
+        }
+      }
+    }
+  }
+}

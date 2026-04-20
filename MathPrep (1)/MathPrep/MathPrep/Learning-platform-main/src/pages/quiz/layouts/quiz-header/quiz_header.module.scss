@@ -1,0 +1,75 @@
+.header {
+  position: relative;
+  background-color: white;
+  width: 100%;
+  padding: 2rem 3.5rem;
+  border-bottom: 1px solid rgba(225, 226, 234, 1);
+  user-select: none;
+  &_top {
+    width: 100%;
+    padding: 1.5rem;
+    border-radius: 0 0 12px 12px;
+    background-color: rgba(68, 27, 100, 1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    &_left {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      p {
+        color: rgba(255, 255, 255, 1);
+        font-family: Montserrat;
+        font-weight: 700;
+        font-size: 1.2rem;
+        line-height: 1.25rem;
+      }
+      span {
+        color: rgba(247, 37, 133, 1);
+        font-size: 1.5rem;
+        font-weight: 900;
+      }
+    }
+    &_right {
+      p {
+        color: rgba(255, 255, 255, 1);
+        font-family: Montserrat;
+        font-weight: 700;
+        font-size: 1.2rem;
+        line-height: 1.25rem;
+      }
+    }
+  }
+  &_bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem 0;
+    &_left {
+      display: flex;
+      gap: 0.5rem;
+      .calculator {
+        &_icon {
+          font-size: 1.1rem;
+          color: rgba(0, 0, 0, 0.87);
+        }
+      }
+    }
+
+    &_right {
+      width: 20rem;
+      text-align: end;
+      .submit {
+        padding: 10px 12px;
+        border-radius: 4px;
+        font-family: Montserrat;
+        font-weight: 700;
+        font-size: 1rem;
+        line-height: 100%;
+        text-transform: none;
+        color: rgba(255, 255, 255, 1);
+        background-color: rgba(247, 37, 133, 1);
+      }
+    }
+  }
+}

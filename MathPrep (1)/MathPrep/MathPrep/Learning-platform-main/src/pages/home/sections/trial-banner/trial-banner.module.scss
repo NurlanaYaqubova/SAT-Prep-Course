@@ -1,0 +1,79 @@
+.trial {
+  padding: 3.75rem 7.5rem;
+  position: relative;
+  max-width: 1440px;
+  margin: 0 auto;
+  &_container {
+    position: relative;
+    max-width: 75rem;
+    margin: 0 auto;
+    height: 33.4rem;
+    border-radius: 2rem;
+    padding: 4rem;
+    box-shadow: 8px 8px 0px 0px rgba(56, 59, 107, 1);
+    background: linear-gradient(112.94deg, #5e328b -6.08%, #3988c4 121.92%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+    .trial-bgr {
+      top: 0;
+      left: 0;
+      position: absolute;
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    &_content {
+      height: 100%;
+      display: grid;
+      align-content: space-between;
+      justify-items: start;
+      z-index: 1;
+      &_title {
+        font-weight: 700;
+        font-size: 2rem;
+        color: white;
+        font-family: "Nunito Sans", sans-serif;
+        line-height: 4rem;
+      }
+      &_list {
+        li {
+          font-size: 1.25rem;
+          color: white;
+          font-family: "Nunito Sans", sans-serif;
+          display: flex;
+          gap: 0.8rem;
+          align-items: center;
+          margin-bottom: 0.6rem;
+        }
+      }
+    }
+    &_image {
+      position: relative;
+      max-width: 24.5rem;
+      max-height: 24.5rem;
+      z-index: 1;
+
+      .yellow-lines {
+        width: 3rem;
+        height: 4rem;
+        position: absolute;
+        top: -3rem;
+        right: 6rem;
+        rotate: 5deg;
+      }
+      img {
+        object-fit: cover;
+        width: 100%;
+      }
+    }
+  }
+  .yellow-lines {
+    position: absolute;
+    height: 5.5;
+    left: 4rem;
+    bottom: -1rem;
+  }
+}

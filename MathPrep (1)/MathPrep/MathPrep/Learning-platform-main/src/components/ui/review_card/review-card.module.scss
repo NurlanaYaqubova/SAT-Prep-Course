@@ -1,0 +1,72 @@
+.card {
+  padding: 2rem 0 2rem;
+  border-bottom: 1px solid rgba(170, 170, 170, 1);
+  &_container {
+    &_head {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 2rem;
+      &_user {
+        display: flex;
+        gap: 1rem;
+        &_avatar {
+          width: 6.37rem;
+          height: 6.37rem;
+          border-radius: 50%;
+          background-color: rgba(204, 204, 204, 1);
+        }
+        &_info {
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          .name {
+            font-family: Montserrat, sans-serif;
+            font-weight: 500;
+            font-size: 1.5rem;
+            line-height: 2rem;
+            color: rgba(28, 53, 84, 1);
+          }
+          .stars {
+            display: flex;
+            gap: 0.3rem;
+            img {
+              width: 1.5rem;
+              height: 1.5rem;
+            }
+          }
+          .date {
+            font-family: Montserrat, sans-serif;
+            font-weight: 500;
+            font-size: 1rem;
+            line-height: 2rem;
+            color: rgb(111, 110, 110);
+          }
+        }
+      }
+      &_reactions {
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+        .like {
+          font-size: 2.5rem;
+          color: rgba(28, 53, 84, 1);
+          cursor: pointer;
+        }
+        .dislike {
+          font-size: 2.5rem;
+          color: rgba(28, 53, 84, 1);
+          cursor: pointer;
+        }
+      }
+    }
+    &_content {
+      &_text {
+        font-family: Montserrat;
+        font-weight: 400;
+        font-size: 1rem;
+        line-height: 1.7rem;
+        color: rgba(128, 128, 128, 1);
+      }
+    }
+  }
+}
